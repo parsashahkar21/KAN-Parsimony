@@ -1,0 +1,36 @@
+# Local environments and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.mplconfig/
+.DS_Store
+.env
+.env.*
+# Large generated artifacts and private datasets
+**/raw/
+**/prepared/
+**/runs/
+**/downloads/
+**/demo/
+retrain/
+*.pt
+*.pth
+*.joblib
+*.npy
+*.npz
+*.lock
+*.partial
+# LaTeX build artifacts
+*.aux
+*.out
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.blg
+# The paper/runs directory contains small archived CSV/JSON outputs, not weights.
+!kan-architecture-study/paper/runs/
+!kan-architecture-study/paper/runs/**

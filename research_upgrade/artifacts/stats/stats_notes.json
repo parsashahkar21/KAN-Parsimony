@@ -1,0 +1,6 @@
+{
+  "bootstrap": 10000,
+  "interpretation": "Population-average D; not per-task guarantees. Fallback to reference makes portfolio D conservative toward non-inferiority.",
+  "noninferiority_margin": "2% relative to reference test NRMSE",
+  "seed": 7919
+}

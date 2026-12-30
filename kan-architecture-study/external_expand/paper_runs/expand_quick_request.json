@@ -1,0 +1,12 @@
+{
+  "architectures": [
+    "w32x16-g5",
+    "w16x8-g8",
+    "w8-g5",
+    "w16x8-g5"
+  ],
+  "device": "cpu",
+  "jobs": 2,
+  "seeds": "from config.json",
+  "threads": 2
+}

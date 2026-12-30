@@ -1,0 +1,7 @@
+{
+  "ctr23_ok_rows": 1612,
+  "ctr23_missing_test_nrmse": 0,
+  "backfill": "all missing CTR23 test.json scored from best.pt; kan_runs rebuilt",
+  "random_pair_T_updated": true,
+  "same_three_minval_verified_complete": true
+}

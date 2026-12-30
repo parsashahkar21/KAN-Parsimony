@@ -1,0 +1,20 @@
+{
+  "n_combos": 67,
+  "n_datasets": 70,
+  "n_folds": 6,
+  "note": "Development-only; confirmatory expand/CTR23 not used. Risk proxy is val-margin violation under the selection rule (near-zero by construction for ref-relative rules)\u2014primary value is comparing portfolios under saving\u2013coverage trade-offs. Prefer compression-coverage / fallback rate as richer risk proxies in follow-up.",
+  "shortlist": [
+    "w32x16-g5",
+    "w16x8-g8",
+    "w8-g5",
+    "w16-g3",
+    "w16-g5",
+    "w16-g8",
+    "w16x8-g12",
+    "w16x8-g3",
+    "w16x8-g5",
+    "w32-g3",
+    "w32-g5",
+    "w32-g8"
+  ]
+}

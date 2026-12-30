@@ -1,0 +1,33 @@
+{
+  "ids": [
+    "expand-oml_359930",
+    "expand-oml_359942",
+    "expand-oml_359948",
+    "expand-oml_360945",
+    "expand-oml_361094",
+    "expand-oml_361289",
+    "expand-oml_363370",
+    "expand-oml_363372",
+    "expand-oml_363373",
+    "expand-oml_363374",
+    "expand-oml_363375",
+    "expand-oml_363376",
+    "expand-oml_363394",
+    "expand-oml_363399",
+    "expand-oml_363417",
+    "expand-oml_363418",
+    "expand-oml_363431",
+    "expand-oml_363433",
+    "expand-oml_363434",
+    "expand-oml_363437",
+    "expand-oml_363439",
+    "expand-oml_363440",
+    "expand-oml_363443",
+    "expand-oml_363447",
+    "expand-oml_363448"
+  ],
+  "n": 25,
+  "rule": "n_train<=50000",
+  "membership_sha256": "029c3e2fc9e22e9d441fdb130ffb7ff98deb40863268c17985c87e9ceefcaead",
+  "note": "Nested size cohort; full expand-33 remains primary frozen membership. Defined pre-outcome by size only."
+}

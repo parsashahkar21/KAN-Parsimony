@@ -1,0 +1,21 @@
+{
+  "complete_ids": [
+    "expand-oml_359930",
+    "expand-oml_359942",
+    "expand-oml_359948",
+    "expand-oml_360945",
+    "expand-oml_361086",
+    "expand-oml_361094",
+    "expand-oml_361103",
+    "expand-oml_361104",
+    "expand-oml_361289",
+    "expand-oml_363370",
+    "expand-oml_363372",
+    "expand-oml_363373",
+    "expand-oml_363374"
+  ],
+  "n_complete": 13,
+  "n_target": 33,
+  "note": "Partial fits only; do not treat as confirmatory until 660/660.",
+  "status": "INTERIM_NOT_FINAL"
+}

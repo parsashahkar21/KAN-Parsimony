@@ -1,0 +1,52 @@
+{
+  "membership_sha256": "d5177dfe226f60cb41cd411c20b15f4335645f57a76f66e89957ae01bfa0d139",
+  "n_errors": 0,
+  "n_test_scores": 660,
+  "summaries": [
+    {
+      "compression_coverage": 0.6242424242424243,
+      "mean_ni_rate": 0.9333333333333332,
+      "mean_saving": 0.34795468774349725,
+      "method": "portfolio_min_val",
+      "n_datasets": 33,
+      "saving_hi": 0.4125684954936691,
+      "saving_lo": 0.2857751556203656
+    },
+    {
+      "compression_coverage": 0.9454545454545454,
+      "mean_ni_rate": 0.8969696969696969,
+      "mean_saving": 0.673757563168613,
+      "method": "portfolio_tol_2pct",
+      "n_datasets": 33,
+      "saving_hi": 0.748939165508406,
+      "saving_lo": 0.5931499082031231
+    },
+    {
+      "compression_coverage": 1.0,
+      "mean_ni_rate": 0.8242424242424242,
+      "mean_saving": 0.5753814922517637,
+      "method": "fixed_compact",
+      "n_datasets": 33,
+      "saving_hi": 0.5928707804087577,
+      "saving_lo": 0.558845115848138
+    },
+    {
+      "compression_coverage": 0.0,
+      "mean_ni_rate": 1.0,
+      "mean_saving": 0.0,
+      "method": "reference",
+      "n_datasets": 33,
+      "saving_hi": 0.0,
+      "saving_lo": 0.0
+    },
+    {
+      "compression_coverage": null,
+      "mean_ni_rate": null,
+      "mean_saving": 0.3258028754251158,
+      "method": "paired_tol_minus_minval",
+      "n_datasets": 33,
+      "saving_hi": 0.399222125997878,
+      "saving_lo": 0.2528823174701176
+    }
+  ]
+}

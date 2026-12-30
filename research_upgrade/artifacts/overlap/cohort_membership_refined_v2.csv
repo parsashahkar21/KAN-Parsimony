@@ -1,0 +1,27 @@
+dataset_id,name,families,block_reasons,confirmatory_clean_v2,notes
+ctr23-361234,abalone,abalone,verified_row_overlap|mech_family_dev:abalone|historical_verified:abalone,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361241,physiochemical_protein,protein,verified_row_overlap|mech_family_dev:protein|historical_verified:protein,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361242,superconductivity,superconduct,verified_row_overlap|mech_family_dev:superconduct|historical_verified:superconductivity,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361243,geographical_origin_of_music,singleton,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361244,solar_flare,singleton,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361247,naval_propulsion_plant,singleton,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361249,white_wine,wine,verified_row_overlap|mech_family_dev:wine|historical_verified:white_wine,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361250,red_wine,wine,verified_row_overlap|mech_family_dev:wine|historical_verified:red_wine,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361251,grid_stability,singleton,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361252,video_transcoding,singleton,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361253,wave_energy,wave_energy,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361254,sarcos,singleton,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361255,california_housing,housing,historical_verified:california_housing,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361256,cpu_activity,cpu,verified_row_overlap|mech_family_dev:cpu|historical_verified:cpu_activity,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361259,pumadyn32nh,puma,mech_family_dev:puma|historical_family:puma_family,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361260,miami_housing,housing,historical_verified:miami_housing,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361261,cps88wages,cps_wages,verified_row_overlap|historical_verified:cps88wages,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361266,kings_county,housing,historical_verified:kings_county,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361267,brazilian_houses,housing,historical_verified:brazilian_houses_source_variant,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361268,fps_benchmark,singleton,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361269,health_insurance,health_insurance,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361616,Moneyball,singleton,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361617,energy_efficiency,singleton,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361618,forest_fires,singleton,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361619,student_performance_por,student,mech_family_dev:student|historical_family:student_por_subset,False,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).
+ctr23-361622,cars,singleton,,True,v2 merges automated deep audit with original manuscript verified overlaps (some housing matches missed by float row hashing).

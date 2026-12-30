@@ -1,0 +1,1 @@
+-r kan-architecture-study/requirements.txt

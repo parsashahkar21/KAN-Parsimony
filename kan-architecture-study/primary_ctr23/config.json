@@ -1,0 +1,23 @@
+{
+  "batch": 256,
+  "bootstrap_seed": 7919,
+  "candidate_set": "all18",
+  "cv_folds": 5,
+  "epochs": 100,
+  "lr": 0.001,
+  "max_dim": 256,
+  "min_target_std": 1e-10,
+  "min_train": 200,
+  "min_val": 50,
+  "patience": 15,
+  "profile": "primary",
+  "random_draws": 128,
+  "random_seed": 314159,
+  "seeds": [
+    17,
+    43
+  ],
+  "split_seed": 271828,
+  "timeout_seconds": 0,
+  "weight_decay": 0.01
+}

@@ -1,0 +1,109 @@
+{
+  "architectures": [
+    "w8-g3",
+    "w8-g5",
+    "w8-g8",
+    "w16-g3",
+    "w16-g5",
+    "w16-g8",
+    "w32-g3",
+    "w32-g5",
+    "w32-g8",
+    "w16x8-g3",
+    "w16x8-g5",
+    "w16x8-g8",
+    "w16x8-g12",
+    "w32x16-g3",
+    "w32x16-g5",
+    "w32x16-g8",
+    "w32x16-g12",
+    "w32x32-g3",
+    "w32x32-g5",
+    "w32x32-g8",
+    "w32x32-g12",
+    "w64-g8",
+    "w64-g12",
+    "w64x32-g8",
+    "w64x32-g12",
+    "w64x64-g8",
+    "w64x64-g12",
+    "w32x16x8-g8",
+    "w32x16x8-g12",
+    "w64x32x16-g8",
+    "w64x32x16-g12"
+  ],
+  "batch": 256,
+  "bootstrap_seed": 7919,
+  "candidate_set": "wide31",
+  "cv_folds": 5,
+  "epochs": 100,
+  "grids": [
+    3,
+    5,
+    8,
+    12
+  ],
+  "lr": 0.001,
+  "max_dim": 256,
+  "min_target_std": 1e-10,
+  "min_train": 200,
+  "min_val": 50,
+  "patience": 15,
+  "profile": "external-expand-v1",
+  "random_draws": 128,
+  "random_seed": 314159,
+  "seeds": [
+    17,
+    43,
+    71,
+    101,
+    137
+  ],
+  "split_seed": 271828,
+  "timeout_seconds": 0,
+  "weight_decay": 0.01,
+  "widths": [
+    [
+      8
+    ],
+    [
+      16
+    ],
+    [
+      32
+    ],
+    [
+      64
+    ],
+    [
+      16,
+      8
+    ],
+    [
+      32,
+      16
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      64,
+      32
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      32,
+      16,
+      8
+    ],
+    [
+      64,
+      32,
+      16
+    ]
+  ]
+}

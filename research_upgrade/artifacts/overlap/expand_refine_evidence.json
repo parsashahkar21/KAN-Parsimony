@@ -1,0 +1,50 @@
+{
+  "evidence": [
+    {
+      "dataset_id": "expand-oml_361088",
+      "reason": "verified exact target multiset vs ctr23-361242",
+      "same_split": 1,
+      "same_y": 1,
+      "tag": "superconduct_vs_ctr23"
+    },
+    {
+      "dataset_id": "expand-oml_361089",
+      "reason": "verified identical split sizes vs ctr23-361255 (source variant / transform)",
+      "same_split": 1,
+      "same_y": 0,
+      "tag": "california_vs_ctr23"
+    },
+    {
+      "dataset_id": "expand-oml_359935",
+      "name": "wine_quality",
+      "reason": "partial row-sketch overlap with TALENT Wine_Quality_*"
+    },
+    {
+      "dataset_id": "expand-oml_359949",
+      "name": "house_sales",
+      "reason": "related to TALENT house_sales_reduced / houses family"
+    },
+    {
+      "dataset_id": "expand-oml_359950",
+      "name": "boston",
+      "reason": "classic Boston housing; exclude as UCI legacy duplicate risk"
+    },
+    {
+      "dataset_id": "expand-oml_361082",
+      "name": "Bike_Sharing_Demand",
+      "reason": "related to TALENT Kaggle_bike_sharing_demand_challange"
+    },
+    {
+      "dataset_id": "expand-oml_361088",
+      "name": "superconduct",
+      "reason": "verified exact target multiset vs ctr23-361242"
+    },
+    {
+      "dataset_id": "expand-oml_361089",
+      "name": "california",
+      "reason": "verified identical split sizes vs ctr23-361255 (source variant / transform)"
+    }
+  ],
+  "n_dropped": 6,
+  "n_keep": 33
+}

@@ -1,0 +1,27 @@
+dataset_id,openml_id,task_id,name,status,reason,n_train,n_val,n_test,raw_features,encoded_features,in_c26,in_c15,in_c14,in_c13,n_train_m,n_val_m,n_test_m,raw_features_m,encoded_features_m
+ctr23-361234,44956,361234,abalone,admitted,CTR23 regression; passes size/schema; no TALENT overlap,3007,752,418,8,11,True,False,False,False,3007,752,418,8,11
+ctr23-361241,44963,361241,physiochemical_protein,admitted,CTR23 regression; passes size/schema; no TALENT overlap,32925,8232,4573,9,9,True,False,False,False,32925,8232,4573,9,9
+ctr23-361242,44964,361242,superconductivity,admitted,CTR23 regression; passes size/schema; no TALENT overlap,15308,3828,2127,81,81,True,False,False,False,15308,3828,2127,81,81
+ctr23-361243,44965,361243,geographical_origin_of_music,admitted,CTR23 regression; passes size/schema; no TALENT overlap,762,191,106,116,116,True,True,True,True,762,191,106,116,116
+ctr23-361244,44966,361244,solar_flare,admitted,CTR23 regression; passes size/schema; no TALENT overlap,767,192,107,10,37,True,True,True,True,767,192,107,10,37
+ctr23-361247,44969,361247,naval_propulsion_plant,admitted,CTR23 regression; passes size/schema; no TALENT overlap,8592,2148,1194,14,14,True,True,True,True,8592,2148,1194,14,14
+ctr23-361249,44971,361249,white_wine,admitted,CTR23 regression; passes size/schema; no TALENT overlap,3526,882,490,11,11,True,False,False,False,3526,882,490,11,11
+ctr23-361250,44972,361250,red_wine,admitted,CTR23 regression; passes size/schema; no TALENT overlap,1151,288,160,11,11,True,False,False,False,1151,288,160,11,11
+ctr23-361251,44973,361251,grid_stability,admitted,CTR23 regression; passes size/schema; no TALENT overlap,7200,1800,1000,12,12,True,True,True,True,7200,1800,1000,12,12
+ctr23-361252,44974,361252,video_transcoding,admitted,CTR23 regression; passes size/schema; no TALENT overlap,49524,12381,6879,18,26,True,True,True,True,49524,12381,6879,18,26
+ctr23-361253,44975,361253,wave_energy,admitted,CTR23 regression; passes size/schema; no TALENT overlap,51840,12960,7200,36,36,True,True,True,True,51840,12960,7200,36,36
+ctr23-361254,44976,361254,sarcos,admitted,CTR23 regression; passes size/schema; no TALENT overlap,35231,8808,4894,21,21,True,True,True,True,35231,8808,4894,21,21
+ctr23-361255,44977,361255,california_housing,admitted,CTR23 regression; passes size/schema; no TALENT overlap,14860,3716,2064,8,8,True,False,False,False,14860,3716,2064,8,8
+ctr23-361256,44978,361256,cpu_activity,admitted,CTR23 regression; passes size/schema; no TALENT overlap,5897,1475,820,21,21,True,False,False,False,5897,1475,820,21,21
+ctr23-361259,44981,361259,pumadyn32nh,admitted,CTR23 regression; passes size/schema; no TALENT overlap,5897,1475,820,32,32,True,True,True,False,5897,1475,820,32,32
+ctr23-361260,44983,361260,miami_housing,admitted,CTR23 regression; passes size/schema; no TALENT overlap,10030,2508,1394,15,15,True,False,False,False,10030,2508,1394,15,15
+ctr23-361261,44984,361261,cps88wages,admitted,CTR23 regression; passes size/schema; no TALENT overlap,20271,5068,2816,6,16,True,False,False,False,20271,5068,2816,6,16
+ctr23-361266,44989,361266,kings_county,admitted,CTR23 regression; passes size/schema; no TALENT overlap,15560,3891,2162,21,75,True,False,False,False,15560,3891,2162,21,75
+ctr23-361267,44990,361267,brazilian_houses,admitted,CTR23 regression; passes size/schema; no TALENT overlap,7697,1925,1070,9,38,True,False,False,False,7697,1925,1070,9,38
+ctr23-361268,44992,361268,fps_benchmark,admitted,CTR23 regression; passes size/schema; no TALENT overlap,17728,4433,2463,43,129,True,True,True,True,17728,4433,2463,43,129
+ctr23-361269,44993,361269,health_insurance,admitted,CTR23 regression; passes size/schema; no TALENT overlap,16035,4009,2228,11,32,True,True,True,True,16035,4009,2228,11,32
+ctr23-361616,41021,361616,Moneyball,admitted,CTR23 regression; passes size/schema; no TALENT overlap,886,222,124,14,61,True,True,True,True,886,222,124,14,61
+ctr23-361617,44960,361617,energy_efficiency,admitted,CTR23 regression; passes size/schema; no TALENT overlap,552,139,77,8,8,True,True,True,True,552,139,77,8,8
+ctr23-361618,44962,361618,forest_fires,admitted,CTR23 regression; passes size/schema; no TALENT overlap,372,93,52,12,31,True,True,True,True,372,93,52,12,31
+ctr23-361619,44967,361619,student_performance_por,admitted,CTR23 regression; passes size/schema; no TALENT overlap,467,117,65,30,73,True,True,False,False,467,117,65,30,73
+ctr23-361622,44994,361622,cars,admitted,CTR23 regression; passes size/schema; no TALENT overlap,578,145,81,17,17,True,True,True,True,578,145,81,17,17

@@ -1,0 +1,143 @@
+{
+  "code_revision": "5351991f83bcf4015e9c5ca71c8b9d91a7f6bf479ab7c1fd1cdc9188cc4b649b",
+  "config": {
+    "architectures": [
+      "w8-g3",
+      "w8-g5",
+      "w8-g8",
+      "w16-g3",
+      "w16-g5",
+      "w16-g8",
+      "w32-g3",
+      "w32-g5",
+      "w32-g8",
+      "w16x8-g3",
+      "w16x8-g5",
+      "w16x8-g8",
+      "w16x8-g12",
+      "w32x16-g3",
+      "w32x16-g5",
+      "w32x16-g8",
+      "w32x16-g12",
+      "w32x32-g3",
+      "w32x32-g5",
+      "w32x32-g8",
+      "w32x32-g12",
+      "w64-g8",
+      "w64-g12",
+      "w64x32-g8",
+      "w64x32-g12",
+      "w64x64-g8",
+      "w64x64-g12",
+      "w32x16x8-g8",
+      "w32x16x8-g12",
+      "w64x32x16-g8",
+      "w64x32x16-g12"
+    ],
+    "batch": 256,
+    "bootstrap_seed": 7919,
+    "candidate_set": "wide31",
+    "cv_folds": 5,
+    "epochs": 100,
+    "grids": [
+      3,
+      5,
+      8,
+      12
+    ],
+    "lr": 0.001,
+    "max_dim": 256,
+    "min_target_std": 1e-10,
+    "min_train": 200,
+    "min_val": 50,
+    "patience": 15,
+    "profile": "external-ctr23",
+    "random_draws": 128,
+    "random_seed": 314159,
+    "seeds": [
+      17,
+      43
+    ],
+    "split_seed": 271828,
+    "timeout_seconds": 0,
+    "weight_decay": 0.01,
+    "widths": [
+      [
+        8
+      ],
+      [
+        16
+      ],
+      [
+        32
+      ],
+      [
+        64
+      ],
+      [
+        16,
+        8
+      ],
+      [
+        32,
+        16
+      ],
+      [
+        32,
+        32
+      ],
+      [
+        64,
+        32
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        32,
+        16,
+        8
+      ],
+      [
+        64,
+        32,
+        16
+      ]
+    ]
+  },
+  "inputs": {
+    "ctr23-361234": "7cf357fee65444ced600d40b83f66b6dc9203978de1d13b712c67b3c2f8e9816",
+    "ctr23-361241": "78a94664041ff3712ca5c4a7575935f8139dc9525b892b8c5d065a615d9bd496",
+    "ctr23-361242": "f4bbd433d1e257be1978ee9f63bdcb159c06dae0191b94f4da81015ed895d608",
+    "ctr23-361243": "3b78fba271cf3e572e030e0d2d433b0a9b3e758cefb4f6b8b1b4a3f4d46b07d9",
+    "ctr23-361244": "4dbbd05fd5a2510cdda4fad10173e20f3ce15fe66baaf40b72024519529f9dc5",
+    "ctr23-361247": "0b9aefc46a8db76aa85ec5a5dcfe8fe0639249eacd4f9c84fba2bb918ab46d4e",
+    "ctr23-361249": "ee6cb0ad61169a77e7cba9ad7103470d06a6af5dd417ac055c8e2ed5b8286151",
+    "ctr23-361250": "e845a2f6aedd3fbfee84e24522ef2b9f70fa69c41dbaae0923462543123bc147",
+    "ctr23-361251": "e3abf0a9d970b8be7ce9acb12cf2c96365bd32612f259d3286f4336a1a02cb47",
+    "ctr23-361252": "7ad51022783c0c5a901d5f445dfecfee0f08d720a965fad92b528d3487d1f49e",
+    "ctr23-361253": "e989926617b749f98f3b78764bb206721ef731779c126d9b6cea8b35afd6dba8",
+    "ctr23-361254": "7bc27a4cf968bbd74b0086678e15d11e7cd4d0538dbbd68729fd93d6e27355d5",
+    "ctr23-361255": "dba54d3645dc28f696815dc63b7675ad91d4c72d767f5ebeadc18f7f5f62e171",
+    "ctr23-361256": "75d560bf6122df3b432f5792b9d9d0f2cea865eecf03b8d751c5ce941d329b83",
+    "ctr23-361259": "f5fc8ab56a152a3729ecf4d44c7b53bf8467249ecfd36a1663f6247f8a5da34a",
+    "ctr23-361260": "099b7bd664b75f16a30322252bac79ee001d11c16683f223b643823ab90681b6",
+    "ctr23-361261": "b8a9c734cfd6a2150bc4f51d9035ba4679a72c2066cb56ff70a4eace6a733cc5",
+    "ctr23-361266": "d47c248823226c68c73cc901046c316c3792a10ac7043e2dc59658ff9d35bedd",
+    "ctr23-361267": "66833ae5c66300f97690e9195b758d5185afcf3463e6ff61ce50f1f678ee5d4f",
+    "ctr23-361268": "a69f191cc07e3cee1033d39d28ef5d276bc0023174167b5abcc2c37c9cbcfd9c",
+    "ctr23-361269": "93ee4c50fc3ff9ee54f525cbe4ba57a4d123279def29416ed44ad477738ddf32",
+    "ctr23-361616": "93b46e26132b654add0f822f218fcd2637ec0cb14739dc9255610573ce06e3b9",
+    "ctr23-361617": "a879eee17e33635e8366d9a0d03f570db224e1d32f03dacce857afad53899714",
+    "ctr23-361618": "b165ca7095f9f024c430a520e6d430f464d6ac2b99df58f56537ef82ff9cef74",
+    "ctr23-361619": "eb6936e2dce18c9f71761d7506492068a9a9e261cfff8a040496772150454278",
+    "ctr23-361622": "a6d3df002ddfec71dc04bb673945766f397ba78cbffad4a240307015c3447597"
+  },
+  "n_ctr23_inspected": 35,
+  "n_external_admitted": 26,
+  "n_external_excluded": 9,
+  "n_talent_reference": 88,
+  "split_hash": "fa38e18313f397a577d9f06fcbec05cf9927cd35816edc5d19f10b2b3812f491",
+  "talent_reference": "primary/data_manifest.csv"
+}

@@ -1,0 +1,38 @@
+{
+  "datasets": [
+    "talent-3D_Estimation_using_RSSI_of_WLAN_dataset_complete_1_target",
+    "talent-airfoil_self_noise",
+    "talent-3D_Estimation_using_RSSI_of_WLAN_dataset",
+    "talent-archive2",
+    "talent-puma32H",
+    "talent-sulfur",
+    "talent-1000-Cameras-Dataset",
+    "talent-stock",
+    "talent-avocado_sales",
+    "talent-debutanizer",
+    "talent-qsar_fish_toxicity",
+    "talent-Parkinsons_Telemonitoring",
+    "talent-CPMP-2015-regression",
+    "talent-concrete_compressive_strength",
+    "talent-Large-scale_Wave_Energy_Farm_Perth_100",
+    "talent-Mobile_Phone_Market_in_Ghana",
+    "talent-houses",
+    "talent-MiamiHousing2016"
+  ],
+  "n": 18,
+  "new_architectures": [
+    "w16x8-g12",
+    "w32x16-g12",
+    "w32x32-g12",
+    "w64-g8",
+    "w64-g12",
+    "w64x32-g8",
+    "w64x32-g12",
+    "w64x64-g8",
+    "w64x64-g12",
+    "w32x16x8-g8",
+    "w32x16x8-g12",
+    "w64x32x16-g8",
+    "w64x32x16-g12"
+  ]
+}

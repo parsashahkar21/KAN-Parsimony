@@ -1,0 +1,13 @@
+{
+  "mean_one_se_saving": 0.3916094823604872,
+  "mean_tol2_saving": 0.4207506868200665,
+  "n_datasets": 13,
+  "note": "Residual paired-bootstrap SE on validation rows; classical one-SE on paired NRMSE difference.",
+  "paired_tol_minus_onese": {
+    "hi": 0.1403647898493259,
+    "lo": -0.052941176470588235,
+    "mean": 0.029141204459579226,
+    "median": 0.0,
+    "n": 13
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "fixed_portfolio": [
+    "w32x16-g5",
+    "w16x8-g8",
+    "w8-g5"
+  ],
+  "global_default": "w32x16-g5",
+  "headline": "parsimony_three_fit",
+  "note": "Frozen before external inspection. Do not retune on OpenML-CTR23.",
+  "policy_kind": "parsimony",
+  "selector_version": "parsimony-v1",
+  "small_fixed_baseline": "w16x8-g5",
+  "tolerance": 0.02
+}

@@ -1,0 +1,151 @@
+{
+  "code_revision": "5351991f83bcf4015e9c5ca71c8b9d91a7f6bf479ab7c1fd1cdc9188cc4b649b",
+  "config": {
+    "architectures": [
+      "w8-g3",
+      "w8-g5",
+      "w8-g8",
+      "w16-g3",
+      "w16-g5",
+      "w16-g8",
+      "w32-g3",
+      "w32-g5",
+      "w32-g8",
+      "w16x8-g3",
+      "w16x8-g5",
+      "w16x8-g8",
+      "w16x8-g12",
+      "w32x16-g3",
+      "w32x16-g5",
+      "w32x16-g8",
+      "w32x16-g12",
+      "w32x32-g3",
+      "w32x32-g5",
+      "w32x32-g8",
+      "w32x32-g12",
+      "w64-g8",
+      "w64-g12",
+      "w64x32-g8",
+      "w64x32-g12",
+      "w64x64-g8",
+      "w64x64-g12",
+      "w32x16x8-g8",
+      "w32x16x8-g12",
+      "w64x32x16-g8",
+      "w64x32x16-g12"
+    ],
+    "batch": 256,
+    "bootstrap_seed": 7919,
+    "candidate_set": "wide31",
+    "cv_folds": 5,
+    "epochs": 100,
+    "grids": [
+      3,
+      5,
+      8,
+      12
+    ],
+    "lr": 0.001,
+    "max_dim": 256,
+    "min_target_std": 1e-10,
+    "min_train": 200,
+    "min_val": 50,
+    "patience": 15,
+    "profile": "external-expand-v1",
+    "random_draws": 128,
+    "random_seed": 314159,
+    "seeds": [
+      17,
+      43,
+      71,
+      101,
+      137
+    ],
+    "split_seed": 271828,
+    "timeout_seconds": 0,
+    "weight_decay": 0.01,
+    "widths": [
+      [
+        8
+      ],
+      [
+        16
+      ],
+      [
+        32
+      ],
+      [
+        64
+      ],
+      [
+        16,
+        8
+      ],
+      [
+        32,
+        16
+      ],
+      [
+        32,
+        32
+      ],
+      [
+        64,
+        32
+      ],
+      [
+        64,
+        64
+      ],
+      [
+        32,
+        16,
+        8
+      ],
+      [
+        64,
+        32,
+        16
+      ]
+    ]
+  },
+  "inputs": {
+    "expand-oml_359930": "e78d29b10531211918716a4c43e1a7a06e521634ff0e2065f1f62ea8aec95bac",
+    "expand-oml_359942": "0ac0ad9f1da236ee381681e27fd07aedb48b168862c5704cd22eee63d2851680",
+    "expand-oml_359948": "0ec1dda4637e6749059bc4340f283371aa1f09fe36634fdf204c70d280142750",
+    "expand-oml_360945": "0491ce751025d881fc3f52b055530afb04c8221c807fb5a70e547a1b236d57f7",
+    "expand-oml_361086": "78d7c10b9736f33055c810291737cceed8469c3df75f5f854ef625ef96ccd599",
+    "expand-oml_361094": "dffcc3b78b89b2b9c5081929509214e30fd8b19c609b1becd7817cf1ecc20ff4",
+    "expand-oml_361103": "67aa83ad1ec7f25ad62aac8a19e11997b3f9a778755600dc0070975596191f5f",
+    "expand-oml_361104": "9cb1b98d37d355216c51f68da7f22bf27c3d7d2296db58216688ce45a7ee15ff",
+    "expand-oml_361289": "d31873eb10c9ce0d79ba0984122889667b9258311dc570b901995fd7ea90a07d",
+    "expand-oml_363370": "908a4877baceee5c215ac10216f39df8ac4ebb3116c260470c745317fa570e78",
+    "expand-oml_363372": "32cada76e247e349f2e428199491af3a57728d1bf6d05f6b85fc336811c502c4",
+    "expand-oml_363373": "ff4ad933cd41142db6a6b5df3bc9e23aee88d4078ab378d8ac9c5b78d9fed012",
+    "expand-oml_363374": "3ab1bbbe1fe0f05a5092f59f252d81b231067004be2d51869b4e5698fd61f95d",
+    "expand-oml_363375": "9b1df4528a2927243b7cdfa4fd490081a5c9cf842b5d13772aae0b08c1246bb4",
+    "expand-oml_363376": "282f643ff12c530462b39039bc721a352a19cac92a7a4885c583a40f050d0ac1",
+    "expand-oml_363377": "5f51db3b0695ec75cff0c885b279566cb19a1e87f5b3ab486f19e67b914ddf6c",
+    "expand-oml_363387": "465d84a569b5a3a0f10d460453a61f857aae5c94431c6f714d6cc102eb925722",
+    "expand-oml_363388": "373f2e4a471330d01c925a0c1affd76bdfa7df1203e30279f706608eddea8410",
+    "expand-oml_363389": "e6b71e23c438cb535aa1fe54c0d38f8af86920ae23e93b664bfaf395036bd18c",
+    "expand-oml_363394": "5b82ce2c794b8939931eb2f6b4a4f05879a66b9a41cd4f9132f6dc55c3218657",
+    "expand-oml_363399": "f05226566bb040602e00535acabd26948d31f910d8061a99e2397d538aa5d1ef",
+    "expand-oml_363417": "506a888855939d2a359c0da2ad81ab4b73dec4a990f3d6accebd197a0f6f0e02",
+    "expand-oml_363418": "88db7f0fa32fe13ba5cca0f894c3438263583bb86b712da97a6f2088f7d621ef",
+    "expand-oml_363431": "9a339efff918acbda0de1f7e16dc33d02e73e9359ffd17d3f67ef00e98ce5e72",
+    "expand-oml_363433": "13dad90bbf1f16a7edfe6cdc398afe5b2c248c9542f4dc56045de49bc987d185",
+    "expand-oml_363434": "62e24f3e71902349f63cd59fb7fcb3e2874fac62282b4cf80815bbe8c0c03e60",
+    "expand-oml_363437": "1d02b6f31e7febeffa4bcd482e1ae66450b14fe835f13461c483f19158301281",
+    "expand-oml_363439": "c00678be65ae3f00ac31088965fa4e9d6db76c474643e7072ee575949816de10",
+    "expand-oml_363440": "0e57afb639edf5b1a99c636b5fd82456e2ff44d9a517aeff623e77afe1159958",
+    "expand-oml_363443": "b1a60e91322deea46ccec47aa72d88cc3a4c61338f704382796111257ac88956",
+    "expand-oml_363444": "41c48b4744befa9c5ab8e8bb1174ea54fc3894a25e28acce7a611e9def0b7a95",
+    "expand-oml_363447": "8a44398df58ed3819760528d45509650a1968004725cca35b5775a5e5baea864",
+    "expand-oml_363448": "a8b0ee329b09444e0a1e5411f088e38e46fffafa5531eac9bacdd904cb0d4031"
+  },
+  "membership_sha256": "d5177dfe226f60cb41cd411c20b15f4335645f57a76f66e89957ae01bfa0d139",
+  "n_external_admitted": 33,
+  "note": "Expand confirmatory cohort frozen after A5 refine; before training outcomes.",
+  "split_hash": "7918c592e422ddd5c1f49d9070a48dbfbb951380abb203eef7b1c4a62d76638b"
+}

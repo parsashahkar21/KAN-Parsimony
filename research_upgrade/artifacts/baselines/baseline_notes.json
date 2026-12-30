@@ -1,0 +1,14 @@
+{
+  "best_relative": "V(a) <= (1+eps)*min_candidate V; matched same-three and full-catalog variants.",
+  "bootstrap_replicates": 10000,
+  "frozen_portfolio": [
+    "w32x16-g5",
+    "w16x8-g8",
+    "w8-g5"
+  ],
+  "one_se": "Across-seed SD proxy only; not validation-sample SE. Residual-based 1-SE pending prediction exports.",
+  "seeds": [
+    17,
+    43
+  ]
+}

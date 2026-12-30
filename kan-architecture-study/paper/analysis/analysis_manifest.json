@@ -1,0 +1,36 @@
+{
+  "corpora": [
+    {
+      "label": "TALENT Non-Wide (18)",
+      "name": "primary",
+      "path": "primary"
+    },
+    {
+      "label": "TALENT Wide (31)",
+      "name": "primary_wide",
+      "path": "primary_wide"
+    },
+    {
+      "label": "OpenML External (CTR23)",
+      "name": "external_ctr23",
+      "path": "external_ctr23"
+    }
+  ],
+  "default": "w32x16-g5",
+  "n_detail_rows": 744,
+  "portfolio": [
+    "w32x16-g5",
+    "w16x8-g8",
+    "w8-g5"
+  ],
+  "primary_tolerance": 0.02,
+  "small_fixed": "w16x8-g5",
+  "tolerances": [
+    0.0,
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1
+  ]
+}

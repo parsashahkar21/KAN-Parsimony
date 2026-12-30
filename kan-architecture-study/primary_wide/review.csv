@@ -1,0 +1,301 @@
+dataset_id,source_group,decision,reason,original_id,target
+talent-1000-Cameras-Dataset,1000camerasdataset,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,43714,unspecified
+talent-2dplanes,related:2dplanes,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,215,unspecified
+talent-3D_Estimation_using_RSSI_of_WLAN_dataset,3destimationusingrssiofwlandataset,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,45718,unspecified
+talent-3D_Estimation_using_RSSI_of_WLAN_dataset_complete_1_target,3destimationusingrssiofwlandatasetcomplete1target,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,45720,unspecified
+talent-ASP-POTASSCO-classification,asppotasscoclassification,,,41705,unspecified
+talent-Abalone_reg,abalonereg,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Ailerons,ailerons,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,296,unspecified
+talent-Amazon_employee_access,amazonemployeeaccess,,,4135,unspecified
+talent-Another-Dataset-on-used-Fiat-500-_1538-rows_,anotherdatasetonusedfiat5001538rows,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,43828,unspecified
+talent-BLE_RSSI_dataset_for_Indoor_localization,blerssidatasetforindoorlocalization,,,,unspecified
+talent-BNG_breast-w_,bngbreastw,,,251,unspecified
+talent-BNG_cmc_,bngcmc,,,255,unspecified
+talent-BNG_echoMonths_,bngechomonths,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,1199,unspecified
+talent-BNG_lowbwt_,bnglowbwt,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,1193,unspecified
+talent-BNG_mv_,bngmv,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,1213,unspecified
+talent-BNG_stock_,bngstock,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,1200,unspecified
+talent-BNG_tic-tac-toe_,bngtictactoe,,,137,unspecified
+talent-Bank_Customer_Churn_Dataset,bankcustomerchurndataset,,,,unspecified
+talent-Basketball_c,basketballc,,,,unspecified
+talent-Bias_correction_r,related:Bias_correction_r,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Bias_correction_r_2,related:Bias_correction_r,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Brazilian_houses_reproduced,brazilianhousesreproduced,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,44152,unspecified
+talent-CPMP-2015-regression,cpmp2015regression,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,41700,unspecified
+talent-CPS1988,cps1988,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,43963,unspecified
+talent-California-Housing-Classification,californiahousingclassification,,,45578,unspecified
+talent-Cardiovascular-Disease-dataset,cardiovasculardiseasedataset,,,45547,unspecified
+talent-Click_prediction_small,clickpredictionsmall,,,,unspecified
+talent-Contaminant-detection-in-packaged-cocoa-hazelnut-spread-jars-using-Microwaves-Sensing-and-Machine-Learning-10.0GHz_Urbinati_,contaminantdetectioninpackagedcocoahazelnutspreadjarsusingmicrowavessensingandmachinelearning100ghzurbinati,,,45538,unspecified
+talent-Contaminant-detection-in-packaged-cocoa-hazelnut-spread-jars-using-Microwaves-Sensing-and-Machine-Learning-10.5GHz_Urbinati_,contaminantdetectioninpackagedcocoahazelnutspreadjarsusingmicrowavessensingandmachinelearning105ghzurbinati,,,45539,unspecified
+talent-Contaminant-detection-in-packaged-cocoa-hazelnut-spread-jars-using-Microwaves-Sensing-and-Machine-Learning-11.0GHz_Urbinati_,contaminantdetectioninpackagedcocoahazelnutspreadjarsusingmicrowavessensingandmachinelearning110ghzurbinati,,,45540,unspecified
+talent-Contaminant-detection-in-packaged-cocoa-hazelnut-spread-jars-using-Microwaves-Sensing-and-Machine-Learning-9.0GHz_Urbinati_,contaminantdetectioninpackagedcocoahazelnutspreadjarsusingmicrowavessensingandmachinelearning90ghzurbinati,,,45536,unspecified
+talent-Contaminant-detection-in-packaged-cocoa-hazelnut-spread-jars-using-Microwaves-Sensing-and-Machine-Learning-9.5GHz_Urbinati_,contaminantdetectioninpackagedcocoahazelnutspreadjarsusingmicrowavessensingandmachinelearning95ghzurbinati,,,45537,unspecified
+talent-CookbookReviews,cookbookreviews,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,45744,unspecified
+talent-Credit_c,creditc,,,,unspecified
+talent-Customer_Personality_Analysis,customerpersonalityanalysis,,,,unspecified
+talent-Data_Science_Salaries,datasciencesalaries,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Diabetic_Retinopathy_Debrecen,diabeticretinopathydebrecen,,,,unspecified
+talent-Diamonds,diamonds,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-E-CommereShippingData,ecommereshippingdata,,,,unspecified
+talent-Employee,employee,,,,unspecified
+talent-FICO-HELOC-cleaned,ficoheloccleaned,,,45553,unspecified
+talent-FOREX_audcad-day-High,forexaudcaddayhigh,,,41721,unspecified
+talent-FOREX_audcad-hour-High,forexaudcadhourhigh,,,41763,unspecified
+talent-FOREX_audchf-day-High,forexaudchfdayhigh,,,41875,unspecified
+talent-FOREX_audjpy-day-High,forexaudjpydayhigh,,,41882,unspecified
+talent-FOREX_audjpy-hour-High,forexaudjpyhourhigh,,,41718,unspecified
+talent-FOREX_audsgd-hour-High,forexaudsgdhourhigh,,,41865,unspecified
+talent-FOREX_audusd-hour-High,forexaudusdhourhigh,,,41843,unspecified
+talent-FOREX_cadjpy-day-High,forexcadjpydayhigh,,,41839,unspecified
+talent-FOREX_cadjpy-hour-High,forexcadjpyhourhigh,,,41833,unspecified
+talent-Facebook_Comment_Volume,facebookcommentvolume,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Firm-Teacher_Clave-Direction_Classification,firmteacherclavedirectionclassification,,,,unspecified
+talent-Fitness_Club_c,fitnessclubc,,,,unspecified
+talent-Food_Delivery_Time,fooddeliverytime,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-GAMETES_Epistasis_2-Way_20atts_0.1H_EDM-1_1,gametesepistasis2way20atts01hedm11,,,40646,unspecified
+talent-GAMETES_Heterogeneity_20atts_1600_Het_0.4_0.2_50_EDM-2_001,gametesheterogeneity20atts1600het040250edm2001,,,40649,unspecified
+talent-Gender_Gap_in_Spanish_WP,gendergapinspanishwp,,,,unspecified
+talent-GesturePhaseSegmentationProcessed,gesturephasesegmentationprocessed,,,4538,unspecified
+talent-Goodreads-Computer-Books,goodreadscomputerbooks,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,43785,unspecified
+talent-HR_Analytics_Job_Change_of_Data_Scientists,hranalyticsjobchangeofdatascientists,,,,unspecified
+talent-Heart-Disease-Dataset-_Comprehensive_,heartdiseasedatasetcomprehensive,,,43672,unspecified
+talent-IEEE80211aa-GATS,ieee80211aagats,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,43180,unspecified
+talent-INNHotelsGroup,innhotelsgroup,,,,unspecified
+talent-Indian_pines,indianpines,,,41972,unspecified
+talent-Insurance,insurance,,,45064,unspecified
+talent-Intersectional-Bias-Assessment,intersectionalbiasassessment,,,45040,unspecified
+talent-Is-this-a-good-customer,isthisagoodcustomer,,,43442,unspecified
+talent-JapaneseVowels,japanesevowels,,,375,unspecified
+talent-Job_Profitability,jobprofitability,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,44311,unspecified
+talent-KDD,kdd,,,45075,unspecified
+talent-KDDCup09_upselling,kddcup09upselling,,,44186,unspecified
+talent-Kaggle_bike_sharing_demand_challange,kagglebikesharingdemandchallange,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,1414,unspecified
+talent-Laptop_Prices_Dataset,laptoppricesdataset,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Large-scale_Wave_Energy_Farm_Perth_100,largescalewaveenergyfarmperth100,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Large-scale_Wave_Energy_Farm_Sydney_100,largescalewaveenergyfarmsydney100,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Large-scale_Wave_Energy_Farm_Sydney_49,largescalewaveenergyfarmsydney49,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Long,long,,,42636,unspecified
+talent-MIC,mic,,,45648,unspecified
+talent-MIP-2016-regression,mip2016regression,,,,unspecified
+talent-MagicTelescope,magictelescope,,,1120,unspecified
+talent-Marketing_Campaign,marketingcampaign,,,,unspecified
+talent-MiamiHousing2016,miamihousing2016,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,43093,unspecified
+talent-Mobile_Phone_Market_in_Ghana,mobilephonemarketinghana,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Mobile_Price_Classification,mobilepriceclassification,,,,unspecified
+talent-Moneyball,moneyball,,,,unspecified
+talent-NASA_PHM2008,nasaphm2008,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-NHANES_age_prediction,nhanesageprediction,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-National_Health_and_Nutrition_Health_Survey,nationalhealthandnutritionhealthsurvey,,,,unspecified
+talent-OnlineNewsPopularity,onlinenewspopularity,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Parkinson_Multiple_Sound_Recording,parkinsonmultiplesoundrecording,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Parkinsons_Telemonitoring,parkinsonstelemonitoring,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Performance-Prediction,performanceprediction,,,43812,unspecified
+talent-PhishingWebsites,phishingwebsites,,,4534,unspecified
+talent-Physicochemical_r,physicochemicalr,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-PieChart3,piechart3,,,1453,unspecified
+talent-Pima_Indians_Diabetes_Database,pimaindiansdiabetesdatabase,,,,unspecified
+talent-PizzaCutter3,pizzacutter3,,,1444,unspecified
+talent-Pumpkin_Seeds,pumpkinseeds,,,,unspecified
+talent-QSAR_biodegradation,qsarbiodegradation,,,,unspecified
+talent-Rain_in_Australia,raininaustralia,,,,unspecified
+talent-SAT11-HAND-runtime-regression,sat11handruntimeregression,,,,unspecified
+talent-SDSS17,sdss17,,,,unspecified
+talent-Shipping,shipping,,,45074,unspecified
+talent-Shop_Customer_Data,shopcustomerdata,,,,unspecified
+talent-Superconductivty,superconductivty,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Telecom_Churn_Dataset,telecomchurndataset,,,,unspecified
+talent-UJI_Pen_Characters,ujipencharacters,,,,unspecified
+talent-VulNoneVul,vulnonevul,,,44150,unspecified
+talent-Water_Quality_and_Potability,waterqualityandpotability,,,,unspecified
+talent-Waterstress,waterstress,,,42464,unspecified
+talent-Wilt,wilt,,,,unspecified
+talent-Wine_Quality_red,winequalityred,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-Wine_Quality_white,winequalitywhite,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-abalone,abalone,,,1557,unspecified
+talent-accelerometer,accelerometer,,,,unspecified
+talent-ada,ada,,,41156,unspecified
+talent-ada_agnostic,adaagnostic,,,,unspecified
+talent-ada_prior,adaprior,,,1037,unspecified
+talent-adult,adult,,,,unspecified
+talent-airfoil_self_noise,airfoilselfnoise,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,43919,unspecified
+talent-airlines_seed_0_nrows_2000_nclasses_10_ncols_100_stratify_True,airlinesseed0nrows2000nclasses10ncols100stratifytrue,,,44528,unspecified
+talent-allbp,allbp,,,40707,unspecified
+talent-allrep,allrep,,,40708,unspecified
+talent-analcatdata_authorship,analcatdataauthorship,,,458,unspecified
+talent-analcatdata_supreme,analcatdatasupreme,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,504,unspecified
+talent-archive2,archive2,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-archive_r56_Portuguese,archiver56portuguese,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-artificial-characters,artificialcharacters,,,1459,unspecified
+talent-auction_verification,auctionverification,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-autoUniv-au4-2500,autounivau42500,,,1548,unspecified
+talent-autoUniv-au7-1100,autounivau71100,,,1552,unspecified
+talent-avocado_sales,avocadosales,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,43927,unspecified
+talent-bank,bank,,,,unspecified
+talent-bank32nh,related:bank32nh,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,558,unspecified
+talent-bank8FM,related:bank8FM,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,572,unspecified
+talent-banknote_authentication,banknoteauthentication,,,,unspecified
+talent-baseball,baseball,,,185,unspecified
+talent-boston,boston,,,,unspecified
+talent-car-evaluation,carevaluation,,,40664,unspecified
+talent-chscase_foot,chscasefoot,,,,unspecified
+talent-churn,churn,,,40701,unspecified
+talent-cmc,cmc,,,23,unspecified
+talent-colleges,colleges,,,,unspecified
+talent-combined_cycle_power_plant,combinedcyclepowerplant,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-communities_and_crime,communitiesandcrime,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-company_bankruptcy_prediction,companybankruptcyprediction,,,,unspecified
+talent-compass,compass,,,44162,unspecified
+talent-concrete_compressive_strength,concretecompressivestrength,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-connect-4,connect4,,,,unspecified
+talent-contraceptive_method_choice,contraceptivemethodchoice,,,,unspecified
+talent-cpu_act,cpuact,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,197,unspecified
+talent-cpu_small,cpusmall,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,562,unspecified
+talent-credit,credit,,,44089,unspecified
+talent-credit-g,creditg,,,,unspecified
+talent-customer_satisfaction_in_airline,customersatisfactioninairline,,,,unspecified
+talent-dabetes_130-us_hospitals,dabetes130ushospitals,,,,unspecified
+talent-dataset_sales,datasetsales,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,42183,unspecified
+talent-debutanizer,debutanizer,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,23516,unspecified
+talent-default_of_credit_card_clients,defaultofcreditcardclients,,,,unspecified
+talent-delta_ailerons,deltaailerons,,,803,unspecified
+talent-delta_elevators,deltaelevators,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,198,unspecified
+talent-dis,dis,,,40713,unspecified
+talent-dna,dna,,,40670,unspecified
+talent-drug_consumption,drugconsumption,,,,unspecified
+talent-dry_bean_dataset,drybeandataset,,,,unspecified
+talent-eeg-eye-state,eegeyestate,,,1471,unspecified
+talent-electricity,electricity,,,151,unspecified
+talent-elevators,elevators,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,216,unspecified
+talent-estimation_of_obesity_levels,estimationofobesitylevels,,,,unspecified
+talent-eucalyptus,eucalyptus,,,,unspecified
+talent-eye_movements,eyemovements,,,1044,unspecified
+talent-eye_movements_bin,eyemovements,,,44130,unspecified
+talent-fifa,fifa,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,44026,unspecified
+talent-first-order-theorem-proving,firstordertheoremproving,,,1475,unspecified
+talent-fried,related:2dplanes,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,564,unspecified
+talent-garments_worker_productivity,garmentsworkerproductivity,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-gas-drift,gasdrift,,,1476,unspecified
+talent-gas_turbine_CO_and_NOx_emission,gasturbinecoandnoxemission,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-golf_play_dataset_extended,golfplaydatasetextended,,,,unspecified
+talent-healthcare_insurance_expenses,healthcareinsuranceexpenses,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-helena,helena,,,,unspecified
+talent-heloc,heloc,,,45023,unspecified
+talent-hill-valley,hillvalley,,,1479,unspecified
+talent-house_16H,house16h,,,44123,unspecified
+talent-house_16H_reg,house16h,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,574,unspecified
+talent-house_8L,house8l,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,218,unspecified
+talent-house_prices_nominal,housepricesnominal,,,,unspecified
+talent-house_sales_reduced,housesalesreduced,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,42635,unspecified
+talent-houses,houses,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,537,unspecified
+talent-housing_price_prediction,housingpriceprediction,,,,unspecified
+talent-htru,htru,,,,unspecified
+talent-ibm-employee-performance,ibmemployeeperformance,,,43895,unspecified
+talent-in_vehicle_coupon_recommendation,invehiclecouponrecommendation,,,,unspecified
+talent-internet_firewall,internetfirewall,,,,unspecified
+talent-internet_usage,internetusage,,,372,unspecified
+talent-jasmine,jasmine,,,,unspecified
+talent-jm1,jm1,,,1053,unspecified
+talent-jungle_chess_2pcs_raw_endgame_complete,junglechess2pcsrawendgamecomplete,,,41027,unspecified
+talent-kc1,kc1,,,1067,unspecified
+talent-kdd_ipums_la_97-small,kddipumsla97small,,,44124,unspecified
+talent-kin8nm,related:bank8FM,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,189,unspecified
+talent-kr-vs-k,krvsk,,,1481,unspecified
+talent-kr-vs-kp,krvskp,,,,unspecified
+talent-kropt,kropt,,,184,unspecified
+talent-law-school-admission-bianry,lawschooladmissionbianry,,,43889,unspecified
+talent-led24,led24,,,40677,unspecified
+talent-led7,led7,,,40678,unspecified
+talent-letter,letter,,,6,unspecified
+talent-madeline,madeline,,,41144,unspecified
+talent-mammography,mammography,,,310,unspecified
+talent-maternal_health_risk,maternalhealthrisk,,,,unspecified
+talent-mauna-loa-atmospheric-co2,maunaloaatmosphericco2,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,41187,unspecified
+talent-mfeat-factors,mfeatfactors,,,12,unspecified
+talent-mfeat-fourier,mfeatfourier,,,14,unspecified
+talent-mfeat-karhunen,mfeatkarhunen,,,16,unspecified
+talent-mfeat-morphological,mfeatmorphological,,,18,unspecified
+talent-mfeat-pixel,mfeatpixel,,,20,unspecified
+talent-mfeat-zernike,mfeatzernike,,,22,unspecified
+talent-mice_protein_expression,miceproteinexpression,,,,unspecified
+talent-microaggregation2,microaggregation2,,,41671,unspecified
+talent-mobile_c36_oversampling,mobilec36oversampling,,,,unspecified
+talent-mozilla4,mozilla4,,,1046,unspecified
+talent-mv,related:2dplanes,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,344,unspecified
+talent-naticusdroid_android_permissions_dataset,naticusdroidandroidpermissionsdataset,,,,unspecified
+talent-national-longitudinal-survey-binary,nationallongitudinalsurveybinary,,,43892,unspecified
+talent-okcupid_stem,okcupidstem,,,45067,unspecified
+talent-one-hundred-plants-margin,onehundredplantsmargin,,,1491,unspecified
+talent-one-hundred-plants-shape,onehundredplantsshape,,,1492,unspecified
+talent-one-hundred-plants-texture,onehundredplantstexture,,,1493,unspecified
+talent-online_shoppers,onlineshoppers,,,45060,unspecified
+talent-optdigits,optdigits,,,28,unspecified
+talent-ozone-level-8hr,ozonelevel8hr,,,1487,unspecified
+talent-ozone_level,ozonelevel,,,301,unspecified
+talent-page-blocks,pageblocks,,,30,unspecified
+talent-pc1,pc1,,,1068,unspecified
+talent-pc3,pc3,,,1050,unspecified
+talent-pc4,pc4,,,1049,unspecified
+talent-pendigits,pendigits,,,32,unspecified
+talent-philippine,philippine,,,,unspecified
+talent-phoneme,phoneme,,,1489,unspecified
+talent-pol,pol,,,44122,unspecified
+talent-pol_reg,pol,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,201,unspecified
+talent-pole,pole,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-predict_students_dropout_and_academic_success,predictstudentsdropoutandacademicsuccess,,,,unspecified
+talent-puma32H,related:bank32nh,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,308,unspecified
+talent-puma8NH,related:bank8FM,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,225,unspecified
+talent-qsar_aquatic_toxicity,qsaraquatictoxicity,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-qsar_fish_toxicity,qsarfishtoxicity,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-rice_cammeo_and_osmancik,ricecammeoandosmancik,,,,unspecified
+talent-ringnorm,ringnorm,,,1496,unspecified
+talent-rl,rl,,,44160,unspecified
+talent-satellite_image,satelliteimage,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,294,unspecified
+talent-satimage,satimage,,,182,unspecified
+talent-segment,segment,,,36,unspecified
+talent-seismic_bumps,seismicbumps,,,,unspecified
+talent-semeion,semeion,,,1501,unspecified
+talent-sensory,sensory,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-shill-bidding,shillbidding,,,42889,unspecified
+talent-shrutime,shrutime,,,45062,unspecified
+talent-shuttle,shuttle,,,40685,unspecified
+talent-socmob,socmob,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,541,unspecified
+talent-space_ga,spacega,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,507,unspecified
+talent-spambase,spambase,,,44,unspecified
+talent-splice,splice,,,46,unspecified
+talent-sports_articles_for_objectivity_analysis,sportsarticlesforobjectivityanalysis,,,,unspecified
+talent-statlog,statlog,,,,unspecified
+talent-steel_industry_energy_consumption,steelindustryenergyconsumption,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-steel_plates_faults,steelplatesfaults,,,,unspecified
+talent-stock,stock,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-stock_fardamento02,stockfardamento02,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,42545,unspecified
+talent-sulfur,sulfur,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,23515,unspecified
+talent-svmguide3,svmguide3,,,1589,unspecified
+talent-sylvine,sylvine,,,41146,unspecified
+talent-taiwanese_bankruptcy_prediction,taiwanesebankruptcyprediction,,,,unspecified
+talent-telco-customer-churn,telcocustomerchurn,,,42178,unspecified
+talent-texture,texture,,,40499,unspecified
+talent-thyroid,thyroid,,,,unspecified
+talent-thyroid-ann,thyroidann,,,40497,unspecified
+talent-thyroid-dis,thyroiddis,,,40478,unspecified
+talent-topo_2_1,topo21,,,,unspecified
+talent-treasury,treasury,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,42367,unspecified
+talent-turiye_student_evaluation,turiyestudentevaluation,,,,unspecified
+talent-twonorm,twonorm,,,1507,unspecified
+talent-us_crime,uscrime,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified
+talent-vehicle,vehicle,,,54,unspecified
+talent-volume,volume,exclude,probable duplicate/near-duplicate within TALENT basic; see overlap.csv,,unspecified
+talent-walking-activity,walkingactivity,,,1509,unspecified
+talent-wall-robot-navigation,wallrobotnavigation,,,1497,unspecified
+talent-water_quality,waterquality,,,,unspecified
+talent-waveform-5000,waveform5000,,,60,unspecified
+talent-waveform_database_generator_version_1,waveformdatabasegeneratorversion1,,,,unspecified
+talent-weather_izmir,weatherizmir,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,42369,unspecified
+talent-website_phishing,websitephishing,,,,unspecified
+talent-wind,wind,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,503,unspecified
+talent-wine,wine,,,44091,unspecified
+talent-wine_quality,winequality,exclude,probable duplicate/near-duplicate within TALENT basic; see overlap.csv,,unspecified
+talent-wine-quality-red,winequalityred,,,40691,unspecified
+talent-wine-quality-white,winequalitywhite,,,40498,unspecified
+talent-yeast,yeast,,,181,unspecified
+talent-yprop_4_1,yprop41,admit,TALENT-basic-2025-01 regression; continuous target; size/schema ok; overlap resolved via source_group,,unspecified

@@ -1,0 +1,6 @@
+{
+  "checksum_kind": "task-list JSON; per-task versions, source checksums and split hashes in acquisition CSV",
+  "release": "OpenML-CTR23 suite 353 / repeat0-fold0-sample0",
+  "sha256": "153da1f0d1e688020218656c8f9455b264317d4d05708e243b736cc4c169ec60",
+  "url": "https://www.openml.org/s/353"
+}

@@ -1,0 +1,12 @@
+{
+  "release": "OpenML expand suites 455/269/297/335 (A3); size-gated A4",
+  "url": "https://www.openml.org/s/455",
+  "sha256": "20ac8276d0def2b1ea87e815ab323e4826bd58a432648e3f655109da03e01806",
+  "checksum_kind": "suite task-list digest; per-task md5/split in info.json",
+  "suites": [
+    "269",
+    "297",
+    "335",
+    "455"
+  ]
+}

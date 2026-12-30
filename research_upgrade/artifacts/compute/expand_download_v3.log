@@ -1,0 +1,135 @@
+Traceback (most recent call last):
+  File "<REPOSITORY_ROOT>/kan-architecture-study/../research_upgrade/scripts/download_external_expand.py", line 236, in <module>
+    main()
+  File "<REPOSITORY_ROOT>/kan-architecture-study/../research_upgrade/scripts/download_external_expand.py", line 194, in main
+    state(
+  File "<REPOSITORY_ROOT>/kan-architecture-study/kanstudy/common.py", line 123, in state
+    raise ValueError(f'{name} is already frozen with a different value. Use a fresh work directory.')
+ValueError: sources/expand_suites.json is already frozen with a different value. Use a fresh work directory.
+[1/106] task 361085
+[2/106] task 361086
+[3/106] task 361087
+[4/106] task 361088
+[5/106] task 361099
+[6/106] task 361103
+[7/106] task 361104
+[8/106] task 363370
+[9/106] task 363371
+[10/106] task 363372
+[11/106] task 363373
+[12/106] task 363374
+[13/106] task 363375
+[14/106] task 363376
+[15/106] task 363377
+[16/106] task 363387
+[17/106] task 363388
+[18/106] task 363389
+[19/106] task 363391
+  ERROR too many rows (1999516>150000); skip before download
+[20/106] task 363394
+[21/106] task 363396
+[22/106] task 363397
+[23/106] task 363399
+[24/106] task 363417
+[25/106] task 363418
+[26/106] task 363426
+[27/106] task 363431
+[28/106] task 363432
+[29/106] task 363433
+[30/106] task 363434
+[31/106] task 363435
+[32/106] task 363436
+[33/106] task 363437
+[34/106] task 363438
+  ERROR too many rows (1026692>150000); skip before download
+[35/106] task 363439
+[36/106] task 363440
+[37/106] task 363442
+  ERROR too many rows (1766475>150000); skip before download
+[38/106] task 363443
+[39/106] task 363444
+[40/106] task 363447
+[41/106] task 363448
+[42/106] task 363452
+[43/106] task 363453
+[44/106] task 167210
+[45/106] task 233211
+[46/106] task 233212
+  ERROR too many rows (188318>150000); skip before download
+[47/106] task 233213
+  ERROR too many rows (583250>150000); skip before download
+[48/106] task 233214
+  ERROR too many features (4992>512); skip before download
+[49/106] task 233215
+[50/106] task 317614
+  ERROR too many rows (400000>150000); skip before download
+[51/106] task 359929
+  ERROR too many rows (10000000>150000); skip before download
+[52/106] task 359930
+[53/106] task 359931
+[54/106] task 359932
+[55/106] task 359933
+[56/106] task 359934
+[57/106] task 359935
+[58/106] task 359936
+[59/106] task 359937
+  ERROR too many rows (166821>150000); skip before download
+[60/106] task 359938
+[61/106] task 359939
+[62/106] task 359940
+[63/106] task 359941
+[64/106] task 359942
+[65/106] task 359943
+  ERROR too many rows (581835>150000); skip before download
+[66/106] task 359944
+[67/106] task 359945
+[68/106] task 359946
+[69/106] task 359948
+[70/106] task 359949
+[71/106] task 359950
+[72/106] task 359951
+[73/106] task 359952
+[74/106] task 360932
+  ERROR too many features (1026>512); skip before download
+[75/106] task 360933
+  ERROR too many features (1026>512); skip before download
+[76/106] task 360945
+[77/106] task 361072
+[78/106] task 361073
+[79/106] task 361074
+[80/106] task 361075
+  ERROR too many features (614>512); skip before download
+[81/106] task 361076
+[82/106] task 361077
+[83/106] task 361078
+[84/106] task 361079
+[85/106] task 361080
+[86/106] task 361081
+[87/106] task 361082
+[88/106] task 361083
+  ERROR too many rows (581835>150000); skip before download
+[89/106] task 361084
+[90/106] task 361089
+[91/106] task 361090
+[92/106] task 361091
+  ERROR too many rows (515345>150000); skip before download
+[93/106] task 361093
+[94/106] task 361094
+[95/106] task 361096
+[96/106] task 361097
+[97/106] task 361098
+[98/106] task 361101
+  ERROR too many rows (581835>150000); skip before download
+[99/106] task 361102
+[100/106] task 361287
+[101/106] task 361288
+[102/106] task 361289
+[103/106] task 361291
+  ERROR too many rows (5465575>150000); skip before download
+[104/106] task 361292
+  ERROR too many rows (188318>150000); skip before download
+[105/106] task 361293
+  ERROR too many rows (1000000>150000); skip before download
+[106/106] task 361294
+  ERROR too many rows (163065>150000); skip before download
+Downloaded OK 86/106 under external_expand

@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Frozen three-fit parsimony versus baselines. Intervals appear in companion CSVs.}
+\label{tab:main_parsimony}
+\begin{tabular}{lccccc}
+\toprule
+Corpus & Method & N & Param saving & Test NRMSE & Rel. test $\Delta$\\
+\midrule
+TALENT Non-Wide (18) & fixed\_default & 18 & 0.0\% & 0.4018 & 0.0\%\\
+TALENT Non-Wide (18) & small\_fixed & 18 & 62.1\% & 0.4068 & 1.6\%\\
+TALENT Non-Wide (18) & parsimony\_three\_fit & 18 & 65.7\% & 0.4041 & -0.2\%\\
+TALENT Non-Wide (18) & exhaustive\_oracle & 18 & 73.5\% & 0.4049 & 0.6\%\\
+TALENT Non-Wide (18) & random\_three\_fit & 18 & 26.7\% & 0.4022 & 0.1\%\\
+TALENT Wide (31) & fixed\_default & 18 & 0.0\% & 0.4018 & 0.0\%\\
+TALENT Wide (31) & small\_fixed & 18 & 62.1\% & 0.4068 & 1.6\%\\
+TALENT Wide (31) & parsimony\_three\_fit & 18 & 65.7\% & 0.4041 & -0.2\%\\
+TALENT Wide (31) & exhaustive\_oracle & 18 & 73.5\% & 0.4051 & 1.0\%\\
+TALENT Wide (31) & random\_three\_fit & 18 & -83.7\% & 0.4021 & 0.2\%\\
+OpenML External (CTR23) & fixed\_default & 26 & 0.0\% & 0.5691 & 0.0\%\\
+OpenML External (CTR23) & small\_fixed & 26 & 59.9\% & 0.5728 & 2.5\%\\
+OpenML External (CTR23) & parsimony\_three\_fit & 26 & 55.3\% & 0.5689 & -1.1\%\\
+OpenML External (CTR23) & exhaustive\_oracle & 26 & 72.2\% & 0.5678 & -1.3\%\\
+OpenML External (CTR23) & random\_three\_fit & 26 & -112.2\% & 0.5674 & -2.0\%\\
+\bottomrule
+\end{tabular}
+\end{table}

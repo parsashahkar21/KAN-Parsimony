@@ -1,0 +1,23 @@
+tag,a,b,n_a,n_b,num_a,num_b,cat_a,cat_b,shared_full_rows,frac_a,frac_b,shared_numeric_only,shared_min_numeric_subset,target_agree_json
+health_insurance,talent-healthcare_insurance_expenses,ctr23-361269,1338,22272,3,4,3,7,0,0.0,0.0,,0,
+wave,talent-Large-scale_Wave_Energy_Farm_Sydney_100,ctr23-361253,2318,72000,201,36,0,0,0,0.0,0.0,,0,
+wave,talent-Large-scale_Wave_Energy_Farm_Sydney_49,ctr23-361253,17964,72000,99,36,0,0,0,0.0,0.0,,0,
+wave,talent-Large-scale_Wave_Energy_Farm_Perth_100,ctr23-361253,7277,72000,201,36,0,0,0,0.0,0.0,,0,
+house_delve,talent-house_8L,talent-house_16H_reg,22784,22784,8,16,0,0,0,0.0,0.0,,0,
+puma,talent-puma32H,ctr23-361259,8192,8192,32,32,0,0,0,0.0,0.0,0,,"{""matched_feature_rows"": 0, ""target_agree"": 0, ""frac_agree"": null}"
+cpu,talent-cpu_act,ctr23-361256,8192,8192,21,21,0,0,8192,1.0,1.0,8192,,"{""matched_feature_rows"": 8192, ""target_agree"": 8192, ""frac_agree"": 1.0}"
+cpu,talent-cpu_small,ctr23-361256,8192,8192,12,21,0,0,0,0.0,0.0,,0,
+synthetic,talent-2dplanes,talent-fried,40768,40768,10,10,0,0,0,0.0,0.0,0,,"{""matched_feature_rows"": 0, ""target_agree"": 0, ""frac_agree"": null}"
+synthetic,talent-fried,talent-mv,40768,40768,10,7,0,3,0,0.0,0.0,,0,
+bng,talent-BNG_echoMonths_,talent-BNG_mv_,17496,78732,5,7,3,3,0,0.0,0.0,,0,
+student,talent-archive_r56_Portuguese,ctr23-361619,651,649,1,13,29,17,0,0.0,0.0,,649,
+cal_housing,talent-houses,ctr23-361255,20640,20640,8,8,0,0,0,0.0,0.0,0,,"{""matched_feature_rows"": 0, ""target_agree"": 0, ""frac_agree"": null}"
+wine_cross,talent-Wine_Quality_red,ctr23-361250,1599,1599,11,11,0,0,1599,1.0,1.0,1599,,"{""matched_feature_rows"": 1599, ""target_agree"": 1599, ""frac_agree"": 1.0}"
+wine_cross,talent-Wine_Quality_white,ctr23-361249,4898,4898,11,11,0,0,4898,1.0,1.0,4898,,"{""matched_feature_rows"": 4898, ""target_agree"": 4898, ""frac_agree"": 1.0}"
+abalone,talent-Abalone_reg,ctr23-361234,4177,4177,7,7,1,1,4177,1.0,1.0,4177,,"{""matched_feature_rows"": 4177, ""target_agree"": 4177, ""frac_agree"": 1.0}"
+protein,talent-Physicochemical_r,ctr23-361241,45730,45730,9,9,0,0,45730,1.0,1.0,45730,,"{""matched_feature_rows"": 45730, ""target_agree"": 45730, ""frac_agree"": 1.0}"
+super,talent-Superconductivty,ctr23-361242,21197,21263,81,81,0,0,21197,1.0,0.996896,21197,,"{""matched_feature_rows"": 21197, ""target_agree"": 21197, ""frac_agree"": 1.0}"
+cps,talent-CPS1988,ctr23-361261,28155,28155,2,2,4,4,28155,1.0,1.0,28155,,"{""matched_feature_rows"": 28155, ""target_agree"": 28155, ""frac_agree"": 1.0}"
+miami,talent-MiamiHousing2016,ctr23-361260,13932,13932,16,15,0,0,0,0.0,0.0,,0,
+brazil,talent-Brazilian_houses_reproduced,ctr23-361267,10692,10692,8,5,0,4,0,0.0,0.0,,0,
+kings,talent-house_sales_reduced,ctr23-361266,21613,21613,18,17,0,4,0,0.0,0.0,,0,

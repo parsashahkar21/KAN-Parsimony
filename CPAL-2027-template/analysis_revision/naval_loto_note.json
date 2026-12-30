@@ -1,0 +1,12 @@
+{
+  "ctr26_mean_abs": -0.00025,
+  "ctr26_without_naval_mean_abs": 0.000293,
+  "ctr13_mean_abs": -0.00159,
+  "ctr13_without_naval_mean_abs": -0.000567,
+  "naval_seed_rel_deltas": [
+    -0.190262,
+    -0.333065
+  ],
+  "w8g8_arch_test_missing": "19/52",
+  "w8g8_selected_test_missing": "9/52"
+}

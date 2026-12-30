@@ -1,0 +1,17 @@
+first,second,reason
+talent-2dplanes,talent-fried,same total rows and feature count
+talent-2dplanes,talent-mv,same total rows and feature count
+talent-Bias_correction_r,talent-Bias_correction_r_2,same total rows and feature count
+talent-Facebook_Comment_Volume,talent-volume,shared rows in training sketch
+talent-Wine_Quality_red,talent-wine_quality,shared rows in training sketch
+talent-Wine_Quality_red,talent-wine-quality-red,normalized name
+talent-Wine_Quality_white,talent-wine_quality,shared rows in training sketch
+talent-Wine_Quality_white,talent-wine-quality-white,normalized name
+talent-bank32nh,talent-puma32H,same total rows and feature count
+talent-bank8FM,talent-kin8nm,same total rows and feature count
+talent-bank8FM,talent-puma8NH,same total rows and feature count
+talent-eye_movements,talent-eye_movements_bin,normalized name
+talent-fried,talent-mv,same total rows and feature count
+talent-house_16H,talent-house_16H_reg,normalized name
+talent-kin8nm,talent-puma8NH,same total rows and feature count
+talent-pol,talent-pol_reg,normalized name

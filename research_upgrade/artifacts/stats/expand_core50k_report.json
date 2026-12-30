@@ -1,0 +1,58 @@
+{
+  "cohort": "expand_core50k",
+  "membership_sha256": "029c3e2fc9e22e9d441fdb130ffb7ff98deb40863268c17985c87e9ceefcaead",
+  "n": 25,
+  "note": "Nested size cohort complete; expand-33 primary membership still finishing 2 large tasks.",
+  "summaries": [
+    {
+      "cohort": "expand_core50k",
+      "coverage": 0.6000000000000001,
+      "hi": 0.40590616018202585,
+      "lo": 0.26913846567548344,
+      "mean_ni": 0.9119999999999999,
+      "mean_saving": 0.3373078110117945,
+      "method": "portfolio_min_val",
+      "n_datasets": 25
+    },
+    {
+      "cohort": "expand_core50k",
+      "coverage": 0.9520000000000001,
+      "hi": 0.7677497705075369,
+      "lo": 0.6053069769248901,
+      "mean_ni": 0.8639999999999999,
+      "mean_saving": 0.691812924003772,
+      "method": "portfolio_tol_2pct",
+      "n_datasets": 25
+    },
+    {
+      "cohort": "expand_core50k",
+      "coverage": 1.0,
+      "hi": 0.5885378569898996,
+      "lo": 0.5503454064202618,
+      "mean_ni": 0.8079999999999999,
+      "mean_saving": 0.5686663981700489,
+      "method": "fixed_compact",
+      "n_datasets": 25
+    },
+    {
+      "cohort": "expand_core50k",
+      "coverage": 0.0,
+      "hi": 0.0,
+      "lo": 0.0,
+      "mean_ni": 1.0,
+      "mean_saving": 0.0,
+      "method": "reference",
+      "n_datasets": 25
+    },
+    {
+      "cohort": "expand_core50k",
+      "coverage": null,
+      "hi": 0.43317632874876066,
+      "lo": 0.27390907768310463,
+      "mean_ni": null,
+      "mean_saving": 0.3545051129919775,
+      "method": "paired_tol_minus_minval",
+      "n_datasets": 25
+    }
+  ]
+}

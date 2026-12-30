@@ -1,0 +1,1 @@
+{"profile":"synthetic-demo","split_seed":271828,"seeds":[17,43],"candidate_set":"all18","epochs":12,"patience":5,"batch":256,"lr":0.001,"weight_decay":0.01,"min_train":200,"min_val":50,"max_dim":256,"min_target_std":1e-10,"random_draws":128,"random_seed":314159,"bootstrap_seed":7919,"cv_folds":3,"timeout_seconds":0}

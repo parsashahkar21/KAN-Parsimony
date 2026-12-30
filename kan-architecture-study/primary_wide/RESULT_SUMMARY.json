@@ -1,0 +1,10 @@
+{
+  "dev_gap_18": 0.0145,
+  "dev_gap_31": 0.02,
+  "holdout_gap_18": 0.00446,
+  "holdout_gap_31": 0.00778,
+  "holdout_new_arch_win_rate": 0.389,
+  "holdout_oracle_improvement": 0.0033209770462079846,
+  "best_b3_test_wide": 0.3991513378287682,
+  "best_b3_method_wide": "rich_neural"
+}

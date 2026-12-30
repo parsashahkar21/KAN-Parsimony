@@ -1,0 +1,49 @@
+first,second,reason
+expand-oml_233211,expand-oml_361080,normalized name
+expand-oml_233211,expand-oml_361096,normalized name
+expand-oml_233215,expand-oml_361097,normalized name
+expand-oml_359935,expand-oml_361076,normalized name
+expand-oml_359936,expand-oml_361074,normalized name
+expand-oml_359938,expand-oml_361081,normalized name
+expand-oml_359938,expand-oml_361098,normalized name
+expand-oml_359939,expand-oml_361287,normalized name
+expand-oml_359944,expand-oml_361288,normalized name
+expand-oml_359946,expand-oml_361073,normalized name
+expand-oml_359949,expand-oml_361084,normalized name
+expand-oml_359949,expand-oml_361102,normalized name
+expand-oml_359952,expand-oml_361079,normalized name
+expand-oml_361078,expand-oml_361089,same total rows and feature count
+expand-oml_361080,expand-oml_361096,normalized name
+expand-oml_361081,expand-oml_361098,normalized name
+expand-oml_361082,expand-oml_361099,normalized name
+expand-oml_361084,expand-oml_361102,normalized name
+expand-oml_363370,expand-oml_363371,same total rows and feature count
+expand-oml_361077,talent-Ailerons,normalized name
+expand-oml_233211,talent-Diamonds,normalized name
+expand-oml_361080,talent-Diamonds,normalized name
+expand-oml_361096,talent-Diamonds,normalized name
+expand-oml_361087,talent-MiamiHousing2016,normalized name
+expand-oml_359941,talent-OnlineNewsPopularity,normalized name
+expand-oml_361093,talent-analcatdata_supreme,normalized name
+expand-oml_361072,talent-cpu_act,normalized name
+expand-oml_359936,talent-elevators,OpenML data ID
+expand-oml_361074,talent-elevators,normalized name
+expand-oml_361090,talent-fifa,OpenML data ID
+expand-oml_359952,talent-house_16H_reg,OpenML data ID
+expand-oml_361079,talent-house_16H_reg,normalized name
+expand-oml_361078,talent-houses,normalized name
+expand-oml_359946,talent-pol_reg,OpenML data ID
+expand-oml_361073,talent-pol_reg,normalized name
+expand-oml_359931,talent-sensory,normalized name
+expand-oml_359932,talent-socmob,OpenML data ID
+expand-oml_359933,talent-space_ga,OpenML data ID
+expand-oml_361085,talent-sulfur,normalized name
+expand-oml_359945,talent-us_crime,normalized name
+expand-oml_359940,talent-yprop_4_1,normalized name
+expand-oml_359944,ctr23-361234,normalized name
+expand-oml_361288,ctr23-361234,normalized name
+expand-oml_361072,ctr23-361256,training rows fingerprint
+expand-oml_359938,ctr23-361267,normalized name
+expand-oml_361081,ctr23-361267,normalized name
+expand-oml_361098,ctr23-361267,normalized name
+expand-oml_167210,ctr23-361616,OpenML data ID

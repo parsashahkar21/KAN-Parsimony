@@ -1,0 +1,20 @@
+{
+  "equals_historical_ctr23_13": true,
+  "ids": [
+    "ctr23-361243",
+    "ctr23-361244",
+    "ctr23-361247",
+    "ctr23-361251",
+    "ctr23-361252",
+    "ctr23-361253",
+    "ctr23-361254",
+    "ctr23-361268",
+    "ctr23-361269",
+    "ctr23-361616",
+    "ctr23-361617",
+    "ctr23-361618",
+    "ctr23-361622"
+  ],
+  "implication": "Expanding beyond ~13 independent CTR23 tasks requires new external datasets (Priority 2).",
+  "n": 13
+}

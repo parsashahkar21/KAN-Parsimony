@@ -1,0 +1,19 @@
+name: Verify research code and saved results
+on:
+  push:
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/verify_saved_results.py
+      - run: python -m pip install -e ./kan-architecture-study
+      - working-directory: kan-architecture-study
+        env:
+          OMP_NUM_THREADS: '1'
+          MPLBACKEND: Agg
+        run: python -m unittest discover -s tests -v

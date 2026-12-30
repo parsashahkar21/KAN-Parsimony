@@ -1,0 +1,4 @@
+corpus,rows,mean_ok_frac,portfolio_complete_frac,space_complete_frac
+primary,36,1.0,1.0,1.0
+primary_wide,36,1.0,1.0,1.0
+external_ctr23,52,1.0,1.0,1.0

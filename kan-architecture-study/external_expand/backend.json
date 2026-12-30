@@ -1,0 +1,9 @@
+{
+  "device": "cpu",
+  "hardware": "Darwin arm64 arm",
+  "numpy_version": "2.4.6",
+  "os_version": "macOS-27.0-arm64-arm-64bit",
+  "python": "3.12.16",
+  "threads": 2,
+  "torch_version": "2.6.0"
+}

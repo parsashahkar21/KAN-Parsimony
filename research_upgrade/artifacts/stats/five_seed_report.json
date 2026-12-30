@@ -1,0 +1,12 @@
+{
+  "complete_seeds": [
+    17,
+    43,
+    71,
+    101,
+    137
+  ],
+  "n_test_errors": 0,
+  "n_test_scores": 260,
+  "note": "Frozen portfolio; no retuning. Seeds beyond {17,43} are robustness replication."
+}

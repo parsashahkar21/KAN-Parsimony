@@ -1,0 +1,98 @@
+[
+  {
+    "cohort": "TALENT-18",
+    "contrast": "portfolio_2pct_vs_ref",
+    "family": "noninferiority_vs_ref",
+    "primary": true
+  },
+  {
+    "cohort": "TALENT-18",
+    "contrast": "minval_same3_vs_ref",
+    "family": "noninferiority_vs_ref",
+    "primary": false
+  },
+  {
+    "cohort": "TALENT-18",
+    "contrast": "compact_fixed_vs_ref",
+    "family": "noninferiority_vs_ref",
+    "primary": false
+  },
+  {
+    "cohort": "TALENT-18",
+    "contrast": "tol_minus_minval_saving_pp",
+    "family": "selection_criterion",
+    "primary": true
+  },
+  {
+    "cohort": "CTR23-13",
+    "contrast": "portfolio_2pct_vs_ref",
+    "family": "noninferiority_vs_ref",
+    "primary": true
+  },
+  {
+    "cohort": "CTR23-13",
+    "contrast": "minval_same3_vs_ref",
+    "family": "noninferiority_vs_ref",
+    "primary": false
+  },
+  {
+    "cohort": "CTR23-13",
+    "contrast": "compact_fixed_vs_ref",
+    "family": "noninferiority_vs_ref",
+    "primary": false
+  },
+  {
+    "cohort": "CTR23-13",
+    "contrast": "tol_minus_minval_saving_pp",
+    "family": "selection_criterion",
+    "primary": true
+  },
+  {
+    "cohort": "CTR23-15",
+    "contrast": "portfolio_2pct_vs_ref",
+    "family": "noninferiority_vs_ref",
+    "primary": true
+  },
+  {
+    "cohort": "CTR23-15",
+    "contrast": "minval_same3_vs_ref",
+    "family": "noninferiority_vs_ref",
+    "primary": false
+  },
+  {
+    "cohort": "CTR23-15",
+    "contrast": "compact_fixed_vs_ref",
+    "family": "noninferiority_vs_ref",
+    "primary": false
+  },
+  {
+    "cohort": "CTR23-15",
+    "contrast": "tol_minus_minval_saving_pp",
+    "family": "selection_criterion",
+    "primary": true
+  },
+  {
+    "cohort": "CTR23-26",
+    "contrast": "portfolio_2pct_vs_ref",
+    "family": "noninferiority_vs_ref",
+    "primary": true
+  },
+  {
+    "cohort": "CTR23-26",
+    "contrast": "minval_same3_vs_ref",
+    "family": "noninferiority_vs_ref",
+    "primary": false
+  },
+  {
+    "cohort": "CTR23-26",
+    "contrast": "compact_fixed_vs_ref",
+    "family": "noninferiority_vs_ref",
+    "primary": false
+  },
+  {
+    "cohort": "CTR23-26",
+    "contrast": "tol_minus_minval_saving_pp",
+    "family": "selection_criterion",
+    "primary": true
+  }
+]

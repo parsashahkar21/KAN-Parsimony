@@ -1,0 +1,146 @@
+{
+  "catalog": [
+    "mlp-w32-actrelu",
+    "mlp-w64-actrelu",
+    "mlp-w128-actrelu",
+    "mlp-w256-actrelu",
+    "mlp-w32x32-actrelu",
+    "mlp-w64x32-actrelu",
+    "mlp-w64x64-actrelu",
+    "mlp-w128x64-actrelu",
+    "mlp-w128x128-actrelu",
+    "mlp-w256x128-actrelu",
+    "mlp-w64x32x16-actrelu",
+    "mlp-w128x64x32-actrelu",
+    "mlp-w256x128x64-actrelu",
+    "mlp-w32-actgelu",
+    "mlp-w64-actgelu",
+    "mlp-w128-actgelu",
+    "mlp-w64x64-actgelu",
+    "mlp-w128x64-actgelu",
+    "mlp-w128x128-actgelu",
+    "mlp-w64x32x16-actgelu",
+    "mlp-w128x64x32-actgelu",
+    "mlp-w256x128x64-actgelu"
+  ],
+  "quick": [
+    "mlp-w128x64-actrelu",
+    "mlp-w64x32-actrelu",
+    "mlp-w32-actrelu",
+    "mlp-w64x64-actrelu"
+  ],
+  "reference_provisional": "mlp-w128x64-actrelu",
+  "note": "Reference/portfolio must be frozen from development-only fits before expand evaluation.",
+  "rows": [
+    {
+      "architecture_id": "mlp-w32-actrelu",
+      "nparams_demo_in16": 577,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w64-actrelu",
+      "nparams_demo_in16": 1153,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w128-actrelu",
+      "nparams_demo_in16": 2305,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w256-actrelu",
+      "nparams_demo_in16": 4609,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w32x32-actrelu",
+      "nparams_demo_in16": 1633,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w64x32-actrelu",
+      "nparams_demo_in16": 3201,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w64x64-actrelu",
+      "nparams_demo_in16": 5313,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w128x64-actrelu",
+      "nparams_demo_in16": 10497,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w128x128-actrelu",
+      "nparams_demo_in16": 18817,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w256x128-actrelu",
+      "nparams_demo_in16": 37377,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w64x32x16-actrelu",
+      "nparams_demo_in16": 3713,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w128x64x32-actrelu",
+      "nparams_demo_in16": 12545,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w256x128x64-actrelu",
+      "nparams_demo_in16": 45569,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w32-actgelu",
+      "nparams_demo_in16": 577,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w64-actgelu",
+      "nparams_demo_in16": 1153,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w128-actgelu",
+      "nparams_demo_in16": 2305,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w64x64-actgelu",
+      "nparams_demo_in16": 5313,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w128x64-actgelu",
+      "nparams_demo_in16": 10497,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w128x128-actgelu",
+      "nparams_demo_in16": 18817,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w64x32x16-actgelu",
+      "nparams_demo_in16": 3713,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w128x64x32-actgelu",
+      "nparams_demo_in16": 12545,
+      "family": "mlp"
+    },
+    {
+      "architecture_id": "mlp-w256x128x64-actgelu",
+      "nparams_demo_in16": 45569,
+      "family": "mlp"
+    }
+  ]
+}

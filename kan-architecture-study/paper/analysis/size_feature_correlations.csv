@@ -1,0 +1,10 @@
+corpus,x,y,n,pearson
+external_ctr23,n_train,relative_param_saving,26,-0.5814677100465925
+external_ctr23,encoded_features,relative_param_saving,26,0.23872172693011587
+external_ctr23,n_train,rel_test_delta_vs_default,26,0.04238030671815184
+primary,n_train,relative_param_saving,18,0.24279120163555143
+primary,encoded_features,relative_param_saving,18,-0.4732824721413607
+primary,n_train,rel_test_delta_vs_default,18,-0.30441504265113223
+primary_wide,n_train,relative_param_saving,18,0.24279120163555143
+primary_wide,encoded_features,relative_param_saving,18,-0.4732824721413607
+primary_wide,n_train,rel_test_delta_vs_default,18,-0.30441504265113223

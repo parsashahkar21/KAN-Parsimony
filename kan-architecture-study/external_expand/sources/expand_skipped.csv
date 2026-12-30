@@ -1,0 +1,21 @@
+task_id,reason
+363391,ValueError: too many rows (1999516>150000); skip before download
+363438,ValueError: too many rows (1026692>150000); skip before download
+363442,ValueError: too many rows (1766475>150000); skip before download
+233212,ValueError: too many rows (188318>150000); skip before download
+233213,ValueError: too many rows (583250>150000); skip before download
+233214,ValueError: too many features (4992>512); skip before download
+317614,ValueError: too many rows (400000>150000); skip before download
+359929,ValueError: too many rows (10000000>150000); skip before download
+359937,ValueError: too many rows (166821>150000); skip before download
+359943,ValueError: too many rows (581835>150000); skip before download
+360932,ValueError: too many features (1026>512); skip before download
+360933,ValueError: too many features (1026>512); skip before download
+361075,ValueError: too many features (614>512); skip before download
+361083,ValueError: too many rows (581835>150000); skip before download
+361091,ValueError: too many rows (515345>150000); skip before download
+361101,ValueError: too many rows (581835>150000); skip before download
+361291,ValueError: too many rows (5465575>150000); skip before download
+361292,ValueError: too many rows (188318>150000); skip before download
+361293,ValueError: too many rows (1000000>150000); skip before download
+361294,ValueError: too many rows (163065>150000); skip before download

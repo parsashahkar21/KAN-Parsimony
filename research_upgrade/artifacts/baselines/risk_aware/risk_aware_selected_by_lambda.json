@@ -1,0 +1,127 @@
+{
+  "0.0": {
+    "mean_saving": 0.5764430604112736,
+    "objective": 0.5764430604112736,
+    "original_portfolio": [
+      "w32x16-g5",
+      "w16x8-g8",
+      "w8-g5"
+    ],
+    "original_stats": {
+      "fallback_rate": 0.19285714285714287,
+      "mean_saving": 0.5764430604112736,
+      "n": 140,
+      "violation_rate": 0.15
+    },
+    "portfolio": [
+      "w32x16-g5",
+      "w16x8-g8",
+      "w8-g5"
+    ],
+    "violation_rate": 0.15
+  },
+  "0.25": {
+    "mean_saving": 0.5764430604112736,
+    "objective": 0.5389430604112736,
+    "original_portfolio": [
+      "w32x16-g5",
+      "w16x8-g8",
+      "w8-g5"
+    ],
+    "original_stats": {
+      "fallback_rate": 0.19285714285714287,
+      "mean_saving": 0.5764430604112736,
+      "n": 140,
+      "violation_rate": 0.15
+    },
+    "portfolio": [
+      "w32x16-g5",
+      "w16x8-g8",
+      "w8-g5"
+    ],
+    "violation_rate": 0.15
+  },
+  "0.5": {
+    "mean_saving": 0.5764430604112736,
+    "objective": 0.5014430604112736,
+    "original_portfolio": [
+      "w32x16-g5",
+      "w16x8-g8",
+      "w8-g5"
+    ],
+    "original_stats": {
+      "fallback_rate": 0.19285714285714287,
+      "mean_saving": 0.5764430604112736,
+      "n": 140,
+      "violation_rate": 0.15
+    },
+    "portfolio": [
+      "w32x16-g5",
+      "w16x8-g8",
+      "w8-g5"
+    ],
+    "violation_rate": 0.15
+  },
+  "1.0": {
+    "mean_saving": 0.547713614186317,
+    "objective": 0.43342789990060276,
+    "original_portfolio": [
+      "w32x16-g5",
+      "w16x8-g8",
+      "w8-g5"
+    ],
+    "original_stats": {
+      "fallback_rate": 0.19285714285714287,
+      "mean_saving": 0.5764430604112736,
+      "n": 140,
+      "violation_rate": 0.15
+    },
+    "portfolio": [
+      "w32x16-g5",
+      "w8-g5",
+      "w16-g8"
+    ],
+    "violation_rate": 0.11428571428571428
+  },
+  "2.0": {
+    "mean_saving": 0.4896441158659351,
+    "objective": 0.34678697300879224,
+    "original_portfolio": [
+      "w32x16-g5",
+      "w16x8-g8",
+      "w8-g5"
+    ],
+    "original_stats": {
+      "fallback_rate": 0.19285714285714287,
+      "mean_saving": 0.5764430604112736,
+      "n": 140,
+      "violation_rate": 0.15
+    },
+    "portfolio": [
+      "w32x16-g5",
+      "w16x8-g3",
+      "w32-g8"
+    ],
+    "violation_rate": 0.07142857142857142
+  },
+  "5.0": {
+    "mean_saving": 0.36103794192697103,
+    "objective": 0.18246651335554248,
+    "original_portfolio": [
+      "w32x16-g5",
+      "w16x8-g8",
+      "w8-g5"
+    ],
+    "original_stats": {
+      "fallback_rate": 0.19285714285714287,
+      "mean_saving": 0.5764430604112736,
+      "n": 140,
+      "violation_rate": 0.15
+    },
+    "portfolio": [
+      "w32x16-g5",
+      "w16x8-g3"
+    ],
+    "violation_rate": 0.03571428571428571
+  }
+}

@@ -1,0 +1,20 @@
+external: 36/660 {'ok': 36}
+external: 72/660 {'ok': 72}
+external: 108/660 {'ok': 108}
+external: 144/660 {'ok': 144}
+external: 180/660 {'ok': 180}
+external: 216/660 {'ok': 216}
+external: 252/660 {'ok': 252}
+external: 288/660 {'ok': 288}
+external: 324/660 {'ok': 324}
+external: 360/660 {'ok': 360}
+external: 396/660 {'ok': 380, 'cached': 16}
+external: 432/660 {'ok': 380, 'cached': 52}
+external: 468/660 {'ok': 380, 'cached': 88}
+external: 504/660 {'ok': 380, 'cached': 124}
+external: 540/660 {'ok': 380, 'cached': 160}
+external: 576/660 {'ok': 380, 'cached': 196}
+external: 612/660 {'ok': 392, 'cached': 220}
+external: 648/660 {'ok': 400, 'cached': 248}
+{'ok': 400, 'cached': 260}
+expand sweep complete (4 arches).

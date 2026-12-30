@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "primary": {
+      "run.json": 3168,
+      "test.json": 648,
+      "prep_dim.json": 90
+    },
+    "primary_wide": {
+      "run.json": 5456,
+      "test.json": 1111,
+      "prep_dim.json": 90
+    },
+    "external_ctr23": {
+      "run.json": 1768,
+      "test.json": 1768,
+      "prep_dim.json": 35
+    },
+    "external_expand": {
+      "run.json": 785,
+      "test.json": 785,
+      "prep_dim.json": 72
+    }
+  },
+  "redacted_local_paths": {
+    "kan-architecture-study/PARSIMONY.md": 1,
+    "research_upgrade/artifacts/compute/expand_download_v3.log": 1,
+    "research_upgrade/artifacts/overlap/dataset_manifest.csv": 1,
+    "research_upgrade/artifacts/stats/five_seed_analyze.log": 1
+  },
+  "note": "Run/test records are cached measurements, not checkpoints. Prep files contain only encoded dimensions for offline replay."
+}

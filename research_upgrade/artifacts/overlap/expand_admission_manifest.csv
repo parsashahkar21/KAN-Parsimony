@@ -1,0 +1,87 @@
+dataset_id,openml_id,task_id,name,status,reason,n_train,n_val,n_test,raw_features,encoded_features
+expand-oml_167210,41021,167210,Moneyball,excluded,OpenML data ID overlap with ctr23-361616,886,222,124,14,61
+expand-oml_233211,42225,233211,diamonds,excluded,normalized name vs talent-Diamonds,38836,9710,5394,9,29
+expand-oml_233215,42570,233215,Mercedes_Benz_Greener_Manufacturing,excluded,encoded dimension 497 outside 1..256,3030,758,421,376,
+expand-oml_359930,550,359930,quake,admitted,passes size/schema; no reference overlap detected,1568,392,218,3,3
+expand-oml_359931,546,359931,sensory,excluded,normalized name vs talent-sensory,414,104,58,11,47
+expand-oml_359932,541,359932,socmob,excluded,OpenML data ID overlap with talent-socmob,832,208,116,5,43
+expand-oml_359933,507,359933,space_ga,excluded,OpenML data ID overlap with talent-space_ga,2236,560,311,6,6
+expand-oml_359934,505,359934,tecator,excluded,insufficient validation/test examples,172,44,24,,
+expand-oml_359935,287,359935,wine_quality,admitted,passes size/schema; no reference overlap detected,4677,1170,650,11,11
+expand-oml_359936,216,359936,elevators,excluded,OpenML data ID overlap with talent-elevators,11951,2988,1660,18,18
+expand-oml_359938,42688,359938,Brazilian_houses,excluded,normalized name vs ctr23-361267,7697,1925,1070,12,41
+expand-oml_359939,422,359939,topo_2_1,excluded,encoded dimension 266 outside 1..256,6396,1600,889,266,
+expand-oml_359940,416,359940,yprop_4_1,excluded,normalized name vs talent-yprop_4_1,6396,1600,889,251,251
+expand-oml_359941,42724,359941,OnlineNewsPopularity,excluded,normalized name vs talent-OnlineNewsPopularity,28543,7136,3965,59,59
+expand-oml_359942,42727,359942,colleges,admitted,passes size/schema; no reference overlap detected,5084,1272,707,44,200
+expand-oml_359944,42726,359944,abalone,excluded,normalized name vs ctr23-361234,3007,752,418,8,11
+expand-oml_359945,42730,359945,us_crime,excluded,normalized name vs talent-us_crime,1435,359,200,126,126
+expand-oml_359946,201,359946,pol,excluded,OpenML data ID overlap with talent-pol_reg,10800,2700,1500,48,48
+expand-oml_359948,41980,359948,SAT11-HAND-runtime-regression,admitted,passes size/schema; no reference overlap detected,3196,800,444,116,131
+expand-oml_359949,42731,359949,house_sales,admitted,passes size/schema; no reference overlap detected,15560,3891,2162,21,41
+expand-oml_359950,531,359950,boston,admitted,passes size/schema; no reference overlap detected,364,91,51,13,24
+expand-oml_359951,42563,359951,house_prices_nominal,excluded,encoded dimension 336 outside 1..256,1051,263,146,79,
+expand-oml_359952,574,359952,house_16H,excluded,OpenML data ID overlap with talent-house_16H_reg,16404,4101,2279,16,16
+expand-oml_360945,43071,360945,MIP-2016-regression,admitted,passes size/schema; no reference overlap detected,784,197,109,144,149
+expand-oml_361072,44132,361072,cpu_act,excluded,normalized name vs talent-cpu_act,5897,1475,820,21,21
+expand-oml_361073,44133,361073,pol,excluded,normalized name vs talent-pol_reg,10800,2700,1500,26,26
+expand-oml_361074,44134,361074,elevators,excluded,normalized name vs talent-elevators,11951,2988,1660,16,16
+expand-oml_361076,44136,361076,wine_quality,excluded,duplicate of expand-oml_359935: normalized name,4677,1170,650,11,11
+expand-oml_361077,44137,361077,Ailerons,excluded,normalized name vs talent-Ailerons,9900,2475,1375,33,33
+expand-oml_361078,44138,361078,houses,excluded,normalized name vs talent-houses,14860,3716,2064,8,8
+expand-oml_361079,44139,361079,house_16H,excluded,normalized name vs talent-house_16H_reg,16404,4101,2279,16,16
+expand-oml_361080,44140,361080,diamonds,excluded,normalized name vs talent-Diamonds,38836,9710,5394,6,6
+expand-oml_361081,44141,361081,Brazilian_houses,excluded,normalized name vs ctr23-361267,7697,1925,1070,8,8
+expand-oml_361082,44142,361082,Bike_Sharing_Demand,admitted,passes size/schema; no reference overlap detected,12512,3129,1738,6,6
+expand-oml_361084,44144,361084,house_sales,excluded,duplicate of expand-oml_359949: normalized name,15560,3891,2162,15,15
+expand-oml_361085,44145,361085,sulfur,excluded,normalized name vs talent-sulfur,7257,1815,1009,6,6
+expand-oml_361086,44146,361086,medical_charges,admitted,passes size/schema; no reference overlap detected,117406,29352,16307,3,3
+expand-oml_361087,44147,361087,MiamiHousing2016,excluded,normalized name vs talent-MiamiHousing2016,10030,2508,1394,13,13
+expand-oml_361088,44148,361088,superconduct,admitted,passes size/schema; no reference overlap detected,15308,3828,2127,79,79
+expand-oml_361089,44025,361089,california,admitted,passes size/schema; no reference overlap detected,14860,3716,2064,8,8
+expand-oml_361090,44026,361090,fifa,excluded,OpenML data ID overlap with talent-fifa,13004,3252,1807,5,5
+expand-oml_361093,44055,361093,analcatdata_supreme,excluded,normalized name vs talent-analcatdata_supreme,2916,730,406,7,17
+expand-oml_361094,44056,361094,visualizing_soil,admitted,passes size/schema; no reference overlap detected,6220,1556,865,4,6
+expand-oml_361096,44059,361096,diamonds,excluded,normalized name vs talent-Diamonds,38836,9710,5394,9,29
+expand-oml_361097,44061,361097,Mercedes_Benz_Greener_Manufacturing,excluded,encoded dimension 1085 outside 1..256,3030,758,421,359,
+expand-oml_361098,44062,361098,Brazilian_houses,excluded,normalized name vs ctr23-361267,7697,1925,1070,11,20
+expand-oml_361099,44063,361099,Bike_Sharing_Demand,excluded,duplicate of expand-oml_361082: normalized name,12512,3129,1738,11,25
+expand-oml_361102,44066,361102,house_sales,excluded,duplicate of expand-oml_359949: normalized name,15560,3891,2162,17,21
+expand-oml_361103,44068,361103,particulate-matter-ukair-2017,admitted,passes size/schema; no reference overlap detected,283895,70974,39430,6,29
+expand-oml_361104,44069,361104,SGEMM_GPU_kernel_performance,admitted,passes size/schema; no reference overlap detected,173952,43488,24160,9,21
+expand-oml_361287,45041,361287,topo_2_1,excluded,encoded dimension 261 outside 1..256,6396,1600,889,255,
+expand-oml_361288,45042,361288,abalone,excluded,normalized name vs ctr23-361234,3007,752,418,8,11
+expand-oml_361289,45043,361289,seattlecrime6,admitted,passes size/schema; no reference overlap detected,37461,9366,5204,4,26
+expand-oml_363370,46657,363370,google_qa_answer_type_reason_explanation,admitted,passes size/schema; no reference overlap detected,3500,876,487,40,225
+expand-oml_363371,46658,363371,google_qa_question_type_reason_explanation,excluded,duplicate of expand-oml_363370: same total rows and feature count,3500,876,487,40,225
+expand-oml_363372,46663,363372,bookprice_prediction,admitted,passes size/schema; no reference overlap detected,3592,898,499,8,119
+expand-oml_363373,46661,363373,jc_penney_products,admitted,passes size/schema; no reference overlap detected,7819,1955,1086,5,65
+expand-oml_363374,46659,363374,women_clothing_review,admitted,passes size/schema; no reference overlap detected,13527,3382,1879,10,80
+expand-oml_363375,46656,363375,ae_price_prediction,admitted,passes size/schema; no reference overlap detected,16316,4079,2267,13,195
+expand-oml_363376,46662,363376,news_popularity2,admitted,passes size/schema; no reference overlap detected,17284,4322,2401,4,24
+expand-oml_363377,46660,363377,mercari_price_suggestion100K,admitted,passes size/schema; no reference overlap detected,72000,18000,10000,11,142
+expand-oml_363387,46695,363387,convai2_inferred,admitted,passes size/schema; no reference overlap detected,105868,26468,14704,4,24
+expand-oml_363388,46696,363388,light_inferred,admitted,passes size/schema; no reference overlap detected,90179,22545,12525,4,24
+expand-oml_363389,46697,363389,opensubtitles_inferred,admitted,passes size/schema; no reference overlap detected,318312,79578,44211,4,24
+expand-oml_363394,46710,363394,UCC,admitted,passes size/schema; no reference overlap detected,31935,7984,4436,18,38
+expand-oml_363396,46621,363396,Wheat,excluded,nonfinite or multi-target train,618,155,86,,
+expand-oml_363397,46638,363397,Phenotype_202,excluded,insufficient validation/test examples,129,33,18,,
+expand-oml_363399,46586,363399,QSAR_Bioconcentration_regression,admitted,passes size/schema; no reference overlap detected,560,141,78,12,54
+expand-oml_363417,46612,363417,heart_failure_clinical_records,admitted,passes size/schema; no reference overlap detected,215,54,30,12,12
+expand-oml_363418,46613,363418,infrared_thermography_temperature,admitted,passes size/schema; no reference overlap detected,734,184,102,33,49
+expand-oml_363426,46717,363426,biosses,excluded,insufficient validation/test examples,72,18,10,,
+expand-oml_363431,46723,363431,Violent_Crime_by_County_1975_to_2016,admitted,passes size/schema; no reference overlap detected,725,182,101,37,77
+expand-oml_363432,46725,363432,Crime_Data_from_2010,excluded,encoded dimension 265 outside 1..256,1120309,280078,155599,25,
+expand-oml_363433,46724,363433,cybersecurity_attacks,admitted,passes size/schema; no reference overlap detected,28800,7200,4000,24,216
+expand-oml_363434,46726,363434,climate_change_impact_on_agriculture_2024,admitted,passes size/schema; no reference overlap detected,7200,1800,1000,14,59
+expand-oml_363435,46727,363435,all-natural-disasters-19002021-eosdis,excluded,encoded dimension 438 outside 1..256,8364,2091,1162,44,
+expand-oml_363436,46728,363436,climate_change_dataset2020-2024,excluded,insufficient validation/test examples,32,8,5,,
+expand-oml_363437,46729,363437,climate_insights_dataset,admitted,passes size/schema; no reference overlap detected,7200,1800,1000,8,68
+expand-oml_363439,46731,363439,temperature_emissions_environmental_trends_2000_2024,admitted,passes size/schema; no reference overlap detected,720,180,100,9,24
+expand-oml_363440,46732,363440,pakistan_hunger_data,admitted,passes size/schema; no reference overlap detected,360,90,50,7,17
+expand-oml_363443,46735,363443,sustainable_development_report_zero_hunger,admitted,passes size/schema; no reference overlap detected,2980,746,414,20,60
+expand-oml_363444,46736,363444,methane_emissions_rice_crop,admitted,passes size/schema; no reference overlap detected,99833,24959,13866,16,64
+expand-oml_363447,46747,363447,IoT_Agriculture_2024,admitted,passes size/schema; no reference overlap detected,27303,6826,3793,12,32
+expand-oml_363448,46748,363448,coffee_distribution_across_94_counties,admitted,passes size/schema; no reference overlap detected,4331,1083,602,20,40
+expand-oml_363452,46754,363452,sleep-deprivation-and-cognitive-performance,excluded,insufficient validation/test examples,43,11,6,,
+expand-oml_363453,46755,363453,social-media-impact-on-suicide-rates,excluded,insufficient validation/test examples,21,6,3,,
